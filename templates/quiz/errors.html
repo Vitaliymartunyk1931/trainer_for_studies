@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Зошит помилок{% endblock %}
+{% block page_name %}Зошит помилок{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Зошит помилок</h1>
+  <p>Персональний список того, що варто закрити до іспиту.</p>
+</div>
+
+<form method="get" class="filters" data-autosubmit>
+  <div class="field">
+    <label for="cause">Причина помилки</label>
+    <select name="cause" id="cause" class="input">
+      <option value="">Усі причини ({{ rows|length }})</option>
+      {% for value, label in causes %}
+      <option value="{{ value }}" {% if active_cause == value %}selected{% endif %}>
+        {{ label }}{% if counts|length %} — {{ counts|default_if_none:0 }}{% endif %}
+      </option>
+      {% endfor %}
+    </select>
+  </div>
+  <noscript><button type="submit" class="btn btn-ghost">Застосувати</button></noscript>
+</form>
+
+{% if rows %}
+  {% for r in rows %}
+  <div class="card mb-2">
+    <div class="row-between mb-2 wrap">
+      <span class="mono tiny mute">{{ r.date }}</span>
+      <span class="badge badge-amber">{{ cause_labels|default_if_none:"" }}{{ r.cause|default:"без причини" }}</span>
+    </div>
+
+    <p class="strong">{{ r.question.text|truncatechars:220 }}</p>
+
+    <div class="row wrap small dim mb-2">
+      <span>Ваша відповідь: <strong class="mono" style="color:var(--err)">{{ r.chosen }}</strong></span>
+      <span>Правильна: <strong class="mono" style="color:var(--ok)">{{ r.question.correct }}</strong></span>
+    </div>
+
+    {% if r.anchor %}
+    <div class="anchor">
+      <div class="anchor-label">Якір</div>
+      <div class="anchor-text">{{ r.anchor.text }}</div>
+    </div>
+    {% endif %}
+
+    <a href="{% url 'quiz:result' r.attempt_id %}" class="btn btn-ghost btn-sm mt-2">Повний розбір спроби</a>
+  </div>
+  {% endfor %}
+{% else %}
+<div class="card">
+  <div class="empty">
+    <div class="empty-title">Зошит порожній</div>
+    <p class="mb-2">Тут з'являться ваші помилки з причинами й правилами-протиотрутами.</p>
+    <a href="{% url 'quiz:start' %}" class="btn btn-primary">Пройти тест</a>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

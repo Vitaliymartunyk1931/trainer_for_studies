@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block title %}Керування питаннями{% endblock %}
+{% block page_name %}Питання{% endblock %}
+{% block topbar_extra %}<a href="{% url 'quiz:admin_create' %}" class="btn btn-primary btn-sm">Додати питання</a>{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Керування питаннями</h1>
+  <p>У базі: {{ questions|length }} записів за поточним фільтром.</p>
+</div>
+
+<form method="get" class="filters">
+  <div class="field field-wide">
+    <label for="q">Пошук</label>
+    <input type="search" name="q" id="q" class="input" value="{{ filters.q }}" placeholder="Текст питання">
+  </div>
+  <div class="field">
+    <label for="exam">Іспит</label>
+    <select name="exam" id="exam" class="input">
+      <option value="">Усі</option>
+      {% for e in exams %}<option value="{{ e.code }}" {% if filters.exam == e.code %}selected{% endif %}>{{ e.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <button type="submit" class="btn btn-primary">Знайти</button>
+</form>
+
+{% if questions %}
+<div class="card">
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>ID</th><th>Питання</th><th>Блок</th><th>Відп.</th><th></th></tr></thead>
+      <tbody>
+      {% for q in questions %}
+        <tr>
+          <td class="mono tiny mute">{{ q.id }}</td>
+          <td>{{ q.text|truncatechars:70 }}</td>
+          <td class="small dim">{{ q.block_title }}</td>
+          <td class="mono">{{ q.correct }}</td>
+          <td style="text-align:right; white-space:nowrap">
+            <a href="{% url 'quiz:admin_edit' q.id %}" class="btn btn-ghost btn-sm">Змінити</a>
+            <form method="post" action="{% url 'quiz:admin_delete' q.id %}" style="display:inline"
+                  onsubmit="return confirm('Видалити це питання? Дію не можна скасувати.')">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-danger btn-sm">Видалити</button>
+            </form>
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% else %}
+<div class="card"><div class="empty">
+  <div class="empty-title">Питань немає</div>
+  <p class="mb-2">Додайте перше питання або змініть фільтр.</p>
+  <a href="{% url 'quiz:admin_create' %}" class="btn btn-primary">Додати питання</a>
+</div></div>
+{% endif %}
+{% endblock %}

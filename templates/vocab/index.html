@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block title %}Словник{% endblock %}
+{% block page_name %}Словник{% endblock %}
+{% block topbar_extra %}
+<a href="{% url 'vocab:train' %}" class="btn btn-primary btn-sm">Тренувати ({{ stats.due }})</a>
+{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Словник</h1>
+  <p>Слова повертаються на повторення саме тоді, коли ви от-от почнете їх забувати.</p>
+</div>
+
+<div class="grid grid-4 mb-3">
+  <div class="stat">
+    <div class="stat-label">Усього слів</div>
+    <div class="stat-value">{{ stats.total }}</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">На сьогодні</div>
+    <div class="stat-value" style="color:var(--accent)">{{ stats.due }}</div>
+    <div class="stat-note">до повторення</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Вивчаються</div>
+    <div class="stat-value" style="color:var(--amber)">{{ stats.learning }}</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Засвоєно</div>
+    <div class="stat-value" style="color:var(--ok)">{{ stats.known }}</div>
+    <div class="stat-note">{{ stats.progress_pct }}% словника</div>
+  </div>
+</div>
+
+<form method="get" class="filters">
+  <div class="field field-wide">
+    <label for="q">Пошук</label>
+    <input type="search" name="q" id="q" class="input" value="{{ filters.q }}" placeholder="Слово, переклад або приклад">
+  </div>
+  <div class="field">
+    <label for="exam">Іспит</label>
+    <select name="exam" id="exam" class="input">
+      <option value="">Усі</option>
+      {% for e in exams %}<option value="{{ e.code }}" {% if filters.exam == e.code %}selected{% endif %}>{{ e.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="field">
+    <label for="deck">Колода</label>
+    <select name="deck" id="deck" class="input">
+      <option value="">Усі</option>
+      {% for d in decks %}<option value="{{ d.code }}" {% if filters.deck == d.code %}selected{% endif %}>{{ d.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <button type="submit" class="btn btn-primary">Знайти</button>
+  <a href="{% url 'vocab:index' %}" class="btn btn-ghost">Скинути</a>
+</form>
+
+{% if user.is_staff %}
+<div class="row mb-2">
+  <a href="{% url 'vocab:create' %}" class="btn btn-ghost btn-sm">Додати слово</a>
+</div>
+{% endif %}
+
+{% if cards %}
+<div class="card">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Слово</th><th>Переклад</th><th>Колода</th><th>Стан</th>{% if user.is_staff %}<th></th>{% endif %}</tr>
+      </thead>
+      <tbody>
+      {% for c in cards %}
+        <tr>
+          <td class="strong">{{ c.front }}</td>
+          <td>{{ c.back }}
+            {% if c.note %}<div class="tiny mute">{{ c.note }}</div>{% endif %}
+          </td>
+          <td class="small dim">{{ c.deck_title }}</td>
+          <td>
+            <span class="badge {% if c.state == 'known' %}badge-ok{% elif c.state == 'due' %}badge-accent{% elif c.state == 'learning' %}badge-amber{% endif %}">{{ c.state_label }}</span>
+          </td>
+          {% if user.is_staff %}
+          <td style="text-align:right; white-space:nowrap">
+            <a href="{% url 'vocab:edit' c.id %}" class="btn btn-ghost btn-sm">Змінити</a>
+            <form method="post" action="{% url 'vocab:delete' c.id %}" style="display:inline"
+                  onsubmit="return confirm('Видалити це слово?')">
+              {% csrf_token %}
+              <button type="submit" class="btn btn-danger btn-sm">Видалити</button>
+            </form>
+          </td>
+          {% endif %}
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% else %}
+<div class="card"><div class="empty">
+  <div class="empty-title">Слів не знайдено</div>
+  <p class="mb-2">Змініть запит або скиньте фільтри.</p>
+  {% if user.is_staff %}<a href="{% url 'vocab:create' %}" class="btn btn-primary">Додати слово</a>{% endif %}
+</div></div>
+{% endif %}
+{% endblock %}

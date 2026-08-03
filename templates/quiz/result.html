@@ -1,0 +1,104 @@
+{% extends "base.html" %}
+{% block title %}Результат тесту{% endblock %}
+{% block page_name %}Результат{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Результат: {{ right }} з {{ total }}</h1>
+  <p>Розбір нижче — головна частина. Прочитайте якорі до помилок.</p>
+</div>
+
+<div class="grid grid-3 mb-3">
+  <div class="stat">
+    <div class="stat-label">Балів</div>
+    <div class="stat-value">{{ attempt.score }}<span class="dim" style="font-size:1rem">%</span></div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Правильно</div>
+    <div class="stat-value" style="color:var(--ok)">{{ right }}</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Помилок</div>
+    <div class="stat-value" style="color:var(--err)">{{ wrong_rows|length }}</div>
+  </div>
+</div>
+
+{% if wrong_rows %}
+<h2>Помилки з розбором</h2>
+{% for r in wrong_rows %}
+<div class="card mb-2">
+  <div class="row-between mb-2 wrap">
+    <span class="badge badge-err">Помилка</span>
+    {% if r.cause_label %}<span class="badge badge-amber">{{ r.cause_label }}</span>{% endif %}
+  </div>
+
+  <p class="strong">{{ r.question.text|linebreaksbr }}</p>
+
+  <div class="choices">
+    {% for o in r.question.options %}
+    <div class="choice {% if o.key == r.question.correct %}is-correct{% elif o.key == r.answer.chosen %}is-wrong{% endif %}">
+      <span class="choice-key">{{ o.key }}</span>
+      <span class="choice-text">
+        {{ o.text }}
+        {% if o.key == r.question.correct %}<span class="badge badge-ok" style="margin-left:8px">правильна</span>
+        {% elif o.key == r.answer.chosen %}<span class="badge badge-err" style="margin-left:8px">ваш вибір</span>{% endif %}
+      </span>
+    </div>
+    {% endfor %}
+  </div>
+
+  {% if r.question.explanation %}
+  <div class="explain">
+    <div class="explain-label">Чому саме так</div>
+    {{ r.question.explanation|linebreaksbr }}
+  </div>
+  {% endif %}
+
+  {% if r.trap %}
+  <div class="explain">
+    <div class="explain-label">Тип пастки: {{ r.trap.title }}</div>
+    {{ r.trap.description }}
+  </div>
+  {% endif %}
+
+  {% if r.anchor %}
+  <div class="anchor">
+    <div class="anchor-label">Якір</div>
+    <div class="anchor-text">{{ r.anchor.text }}</div>
+  </div>
+  {% endif %}
+</div>
+{% endfor %}
+{% else %}
+<div class="card">
+  <div class="empty">
+    <div class="empty-title">Жодної помилки</div>
+    <p class="mb-2">Усі відповіді правильні. Спробуйте складніший блок або більше питань.</p>
+    <a href="{% url 'quiz:start' %}" class="btn btn-primary">Новий тест</a>
+  </div>
+</div>
+{% endif %}
+
+<details class="card mt-2">
+  <summary class="strong" style="cursor:pointer">Показати всі питання спроби ({{ total }})</summary>
+  <div class="table-wrap mt-2">
+    <table>
+      <thead><tr><th>Питання</th><th>Ваша відповідь</th><th>Правильна</th></tr></thead>
+      <tbody>
+      {% for r in rows %}
+        <tr>
+          <td>{{ r.question.text|truncatechars:80 }}</td>
+          <td>{% if r.answer.correct %}<span class="badge badge-ok">{{ r.answer.chosen }}</span>{% else %}<span class="badge badge-err">{{ r.answer.chosen }}</span>{% endif %}</td>
+          <td class="mono">{{ r.question.correct }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</details>
+
+<div class="row mt-3">
+  <a href="{% url 'quiz:start' %}" class="btn btn-primary">Ще один тест</a>
+  <a href="{% url 'quiz:errors' %}" class="btn btn-ghost">До зошита помилок</a>
+</div>
+{% endblock %}

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block title %}Статистика бази{% endblock %}
+{% block page_name %}Статистика бази{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Статистика бази</h1>
+  <p>Наповнення контенту й активність користувачів.</p>
+</div>
+
+<div class="grid grid-4 mb-3">
+  <div class="stat"><div class="stat-label">Питань</div><div class="stat-value">{{ total_questions }}</div></div>
+  <div class="stat"><div class="stat-label">Матеріалів</div><div class="stat-value">{{ total_materials }}</div></div>
+  <div class="stat"><div class="stat-label">Спроб</div><div class="stat-value">{{ total_attempts }}</div></div>
+  <div class="stat"><div class="stat-label">Середній бал</div><div class="stat-value">{{ avg_score }}%</div></div>
+</div>
+
+<div class="grid grid-2">
+  <div class="card">
+    <h2>Питань за іспитами</h2>
+    <div class="table-wrap"><table><tbody>
+      {% for row in by_exam %}<tr><td>{{ row.title }}</td><td class="mono strong" style="text-align:right">{{ row.count }}</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+  <div class="card">
+    <h2>Питань за блоками</h2>
+    <div class="table-wrap"><table><tbody>
+      {% for row in by_block %}<tr><td>{{ row.title }}</td><td class="mono strong" style="text-align:right">{{ row.count }}</td></tr>{% endfor %}
+    </tbody></table></div>
+  </div>
+</div>
+
+<div class="card mt-2">
+  <h2>Останні завершені спроби</h2>
+  {% if recent %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Користувач</th><th>Дата</th><th>Результат</th></tr></thead>
+    <tbody>
+    {% for a in recent %}
+      <tr>
+        <td class="strong">{{ a.user }}</td>
+        <td class="mono small">{{ a.finished|slice:":16" }}</td>
+        <td><span class="badge {% if a.score >= 80 %}badge-ok{% elif a.score < 50 %}badge-err{% else %}badge-amber{% endif %}">{{ a.score }}%</span></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% else %}<p class="dim mb-0">Завершених спроб ще немає.</p>{% endif %}
+</div>
+{% endblock %}

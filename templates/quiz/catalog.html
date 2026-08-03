@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% block title %}Каталог питань{% endblock %}
+{% block page_name %}Каталог питань{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Каталог питань</h1>
+  <p>Знайдено: {{ questions|length }}. Шукайте за текстом або фільтруйте за блоком.</p>
+</div>
+
+<form method="get" class="filters">
+  <div class="field field-wide">
+    <label for="q">Пошук за текстом</label>
+    <input type="search" name="q" id="q" class="input" value="{{ filters.q }}" placeholder="Слово з питання або розбору">
+  </div>
+  <div class="field">
+    <label for="exam">Іспит</label>
+    <select name="exam" id="exam" class="input">
+      <option value="">Усі</option>
+      {% for e in exams %}<option value="{{ e.code }}" {% if filters.exam == e.code %}selected{% endif %}>{{ e.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="field">
+    <label for="block">Блок</label>
+    <select name="block" id="block" class="input">
+      <option value="">Усі</option>
+      {% for b in blocks %}<option value="{{ b.code }}" {% if filters.block == b.code %}selected{% endif %}>{{ b.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <div class="field">
+    <label for="difficulty">Складність</label>
+    <select name="difficulty" id="difficulty" class="input">
+      <option value="">Будь-яка</option>
+      <option value="1" {% if filters.difficulty == "1" %}selected{% endif %}>Базова</option>
+      <option value="2" {% if filters.difficulty == "2" %}selected{% endif %}>Середня</option>
+      <option value="3" {% if filters.difficulty == "3" %}selected{% endif %}>Висока</option>
+    </select>
+  </div>
+  <button type="submit" class="btn btn-primary">Знайти</button>
+  <a href="{% url 'quiz:catalog' %}" class="btn btn-ghost">Скинути</a>
+</form>
+
+{% if questions %}
+  {% for q in questions %}
+  <div class="card mb-2">
+    <div class="row wrap mb-2">
+      <span class="badge badge-accent">{{ q.block_title }}</span>
+      <span class="badge">{{ q.exam_title }}</span>
+      <span class="badge">складність {{ q.difficulty }}</span>
+    </div>
+    <p class="strong mb-2">{{ q.text|truncatechars:200 }}</p>
+    <details>
+      <summary class="small dim" style="cursor:pointer">Показати відповідь і розбір</summary>
+      <div class="mt-2">
+        <p class="small mb-1"><strong>Правильна відповідь:</strong> <span class="mono">{{ q.correct }}</span></p>
+        {% if q.explanation %}<div class="explain"><div class="explain-label">Розбір</div>{{ q.explanation }}</div>{% endif %}
+      </div>
+    </details>
+  </div>
+  {% endfor %}
+{% else %}
+<div class="card">
+  <div class="empty">
+    <div class="empty-title">Нічого не знайдено</div>
+    <p class="mb-0">Спробуйте інші слова або скиньте фільтри.</p>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

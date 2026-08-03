@@ -1,0 +1,70 @@
+<div class="page-head">
+  <span class="badge badge-amber mb-1">У розробці</span>
+  <h1 class="mb-0">ЄФВВ — єдине фахове вступне випробування</h1>
+  <p>Напрям з'явиться в тренажері наступним. Нижче — що вже відомо про формат.</p>
+</div>
+
+<div class="card mb-2">
+  <h2>Що це таке</h2>
+  <p class="mb-2">ЄФВВ — форма зовнішнього оцінювання підготовки вступника з певного
+  предметного спрямування для здобуття магістерського рівня освіти. Складається
+  у формі комп'ютерного тестування в обладнаних пунктах в Україні та за кордоном.</p>
+  <div class="grid grid-3">
+    <div class="stat">
+      <div class="stat-label">Завдань</div>
+      <div class="stat-value">140</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Часу</div>
+      <div class="stat-value">180<span class="dim" style="font-size:1rem"> хв</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Напрямів</div>
+      <div class="stat-value">10</div>
+    </div>
+  </div>
+  <p class="small dim mt-2 mb-0">Дані наведено за офіційними матеріалами УЦОЯО на 2026 рік.
+  Перед реєстрацією звіряйтеся з актуальними умовами прийому.</p>
+</div>
+
+<h2>Предметні спрямування 2026 року</h2>
+<div class="grid grid-2 mb-3">
+  {% for d in directions %}
+  <div class="card">
+    <div class="row-between mb-1">
+      <h3 class="mb-0" style="font-size:1rem">{{ d.title }}</h3>
+      <span class="badge">скоро</span>
+    </div>
+    <p class="dim small mb-0">{{ d.note }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="card">
+  <h2>Що буде в тренажері</h2>
+  <p class="mb-2">Для кожного спрямування плануємо той самий набір, що вже працює
+  для ЄВІ та ЄВВ:</p>
+  <ul class="dim small mb-2">
+    <li>банк питань із розборами та типами пасток;</li>
+    <li>тести з довільною вибіркою й таймером;</li>
+    <li>зошит помилок із причинами та якорями;</li>
+    <li>картки термінів з інтервальним повторенням;</li>
+    <li>бібліотека матеріалів за програмою.</li>
+  </ul>
+  <p class="small mb-2"><strong>Черговість наповнення</strong> залежить від попиту.
+  Якщо вам потрібне конкретне спрямування — напишіть, і почнемо з нього.</p>
+  <a href="{% url 'pages:contacts' %}" class="btn btn-primary">Замовити напрям</a>
+</div>
+
+<div class="card mt-2">
+  <h3>Поки що доступні</h3>
+  <div class="grid grid-3 mt-2">
+    {% for e in exams %}
+    <a href="{% url 'quiz:start' %}" class="card" style="color:inherit; box-shadow:none">
+      <span class="badge badge-ok mb-1">готово</span>
+      <h3 class="mb-1" style="font-size:.98rem">{{ e.title }}</h3>
+      <p class="dim small mb-0">{{ e.description }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</div>

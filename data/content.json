@@ -1,0 +1,2021 @@
+{
+  "exams": [
+    {
+      "code": "yevi_eng",
+      "title": "ЄВІ — Англійська мова",
+      "description": "30 завдань: читання та Use of English. Рівень B1–B2."
+    },
+    {
+      "code": "yevi_tznk",
+      "title": "ЄВІ — ТЗНК",
+      "description": "27 завдань, 33 бали: мова, аналіз текстів, логіка, аналітика."
+    },
+    {
+      "code": "yevv",
+      "title": "ЄВВ — Методологія наукових досліджень",
+      "description": "100 завдань за 150 хвилин. Вступ до аспірантури."
+    }
+  ],
+  "blocks": [
+    {
+      "code": "eng_matching",
+      "exam": "yevi_eng",
+      "title": "Reading: Multiple Matching"
+    },
+    {
+      "code": "eng_choice",
+      "exam": "yevi_eng",
+      "title": "Reading: Multiple Choice"
+    },
+    {
+      "code": "eng_vocab",
+      "exam": "yevi_eng",
+      "title": "Use of English: Vocabulary"
+    },
+    {
+      "code": "eng_grammar",
+      "exam": "yevi_eng",
+      "title": "Use of English: Grammar"
+    },
+    {
+      "code": "tznk_micro",
+      "exam": "yevi_tznk",
+      "title": "Мікротексти"
+    },
+    {
+      "code": "tznk_texts",
+      "exam": "yevi_tznk",
+      "title": "Тексти А і Б"
+    },
+    {
+      "code": "tznk_logic",
+      "exam": "yevi_tznk",
+      "title": "Логічні міркування"
+    },
+    {
+      "code": "tznk_analyt",
+      "exam": "yevi_tznk",
+      "title": "Аналітичне мислення"
+    },
+    {
+      "code": "yevv_science",
+      "exam": "yevv",
+      "title": "Наука і пізнання"
+    },
+    {
+      "code": "yevv_method",
+      "exam": "yevv",
+      "title": "Методологія та методи"
+    },
+    {
+      "code": "yevv_org",
+      "exam": "yevv",
+      "title": "Організація дослідження"
+    },
+    {
+      "code": "yevv_ethics",
+      "exam": "yevv",
+      "title": "Академічна доброчесність"
+    }
+  ],
+  "topics": [
+    {
+      "code": "eng_collocations",
+      "block": "eng_vocab",
+      "title": "Сталі словосполучення"
+    },
+    {
+      "code": "eng_phrasal",
+      "block": "eng_vocab",
+      "title": "Фразові дієслова"
+    },
+    {
+      "code": "eng_prepositions",
+      "block": "eng_vocab",
+      "title": "Прийменники"
+    },
+    {
+      "code": "eng_tenses",
+      "block": "eng_grammar",
+      "title": "Часи та пасив"
+    },
+    {
+      "code": "eng_structures",
+      "block": "eng_grammar",
+      "title": "Конструкції"
+    },
+    {
+      "code": "tznk_paronyms",
+      "block": "tznk_micro",
+      "title": "Пароніми"
+    },
+    {
+      "code": "tznk_calques",
+      "block": "tznk_micro",
+      "title": "Кальки й керування"
+    },
+    {
+      "code": "tznk_syllogism",
+      "block": "tznk_logic",
+      "title": "Умовиводи"
+    },
+    {
+      "code": "tznk_fallacy",
+      "block": "tznk_logic",
+      "title": "Логічні хиби"
+    },
+    {
+      "code": "yevv_terms",
+      "block": "yevv_method",
+      "title": "Терміни методології"
+    }
+  ],
+  "trap_types": [
+    {
+      "code": "literal_match",
+      "title": "Дослівний збіг слова",
+      "description": "Однакове слово стоїть і в тексті, і у варіанті, але в різних значеннях. Правильна відповідь виражена перефразуванням, а не повтором."
+    },
+    {
+      "code": "no_anchor",
+      "title": "Варіант без текстового якоря",
+      "description": "Варіант відповідає загальному враженню від тексту, але не має конкретної фрази-підтвердження."
+    },
+    {
+      "code": "detail_mismatch",
+      "title": "Збіг теми без збігу деталі",
+      "description": "Тематична відповідність є, але одна конкретна деталь (час, місце, кількість) суперечить тексту."
+    },
+    {
+      "code": "plausible_motive",
+      "title": "Правдоподібний мотив",
+      "description": "Варіант пропонує логічне зі здорового глузду пояснення, якого немає в тексті."
+    },
+    {
+      "code": "calque",
+      "title": "Калька з української",
+      "description": "Конструкція скопійована з української мови й не відповідає нормі мови завдання."
+    },
+    {
+      "code": "close_synonym",
+      "title": "Близький синонім",
+      "description": "Слово має схоже значення, але не поєднується з оточенням або має інший відтінок."
+    },
+    {
+      "code": "reversed_implication",
+      "title": "Розворот стрілки",
+      "description": "З «якщо A, то B» робиться хибний висновок «якщо B, то A»."
+    },
+    {
+      "code": "level_shift",
+      "title": "Зсув рівня узагальнення",
+      "description": "Правильне твердження, але воно стосується іншого рівня або іншого поняття, ніж питає завдання."
+    }
+  ],
+  "anchors": [
+    {
+      "code": "a_paraphrase",
+      "title": "Перефразування",
+      "text": "Правильна відповідь майже завжди виражена іншими словами. Дослівний збіг слова — червоний прапорець, а не підказка."
+    },
+    {
+      "code": "a_show_sentence",
+      "title": "Покажи речення",
+      "text": "До кожного слова варіанта має знайтися конкретна фраза в тексті. Немає фрази — немає відповіді."
+    },
+    {
+      "code": "a_check_details",
+      "title": "Перевір кожну деталь",
+      "text": "Одна непідтверджена деталь (morning, river, only) анулює весь варіант, навіть якщо тема збігається."
+    },
+    {
+      "code": "a_text_says",
+      "title": "Причину називає текст",
+      "text": "Якщо для вибору варіанта довелося подумки дописати «ну, напевно, тому що…» — це ваша гіпотеза, а не відповідь."
+    },
+    {
+      "code": "a_right_of_gap",
+      "title": "Дивись праворуч від пропуску",
+      "text": "Додаток, прийменник, частка чи розділовий знак після пропуску визначають потрібну форму."
+    },
+    {
+      "code": "a_who_acts",
+      "title": "Хто виконує дію",
+      "text": "Якщо дію виконують над підметом, а не він сам — потрібен пасив: be/been + V3."
+    },
+    {
+      "code": "a_collocation",
+      "title": "Пріоритет колокації",
+      "text": "Стале словосполучення важливіше за «загальне значення» слова. Спершу перевіряй колокацію."
+    },
+    {
+      "code": "a_necessary_sufficient",
+      "title": "Необхідна vs достатня умова",
+      "text": "«X — необхідна умова Y» означає Y → X. Законні ходи: ланцюжок і контрапозиція. Розворот стрілки заборонений."
+    },
+    {
+      "code": "a_ukr_norm",
+      "title": "Норма проти кальки",
+      "text": "Перевіряй керування: за допомогою (засіб) / з допомогою (особа); згідно з; відповідно до; брати участь."
+    },
+    {
+      "code": "a_canonical",
+      "title": "Найканонічніше формулювання",
+      "text": "У ЄВВ правильна відповідь — та, що ближча до підручникової дефініції, а не до практичного досвіду."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q_eng_001",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "Researchers decided to ______ a survey among first-year students.",
+      "options": [
+        {
+          "key": "A",
+          "text": "carry"
+        },
+        {
+          "key": "B",
+          "text": "conduct"
+        },
+        {
+          "key": "C",
+          "text": "oversee"
+        },
+        {
+          "key": "D",
+          "text": "make"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Опитування «проводять»: conduct / carry out / lead a survey. Варіант carry без out означає «нести». Oversee — «наглядати», за опитуванням не наглядають. Make із survey не поєднується.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_002",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "In the thick fog the guide lost ______ of the group and had to call for help.",
+      "options": [
+        {
+          "key": "A",
+          "text": "vision"
+        },
+        {
+          "key": "B",
+          "text": "view"
+        },
+        {
+          "key": "C",
+          "text": "sight"
+        },
+        {
+          "key": "D",
+          "text": "look"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "close_synonym",
+      "anchor": "a_right_of_gap",
+      "explanation": "Сталий вираз to lose sight of — «втратити з поля зору». Прийменник of після пропуску підказує саме цю конструкцію. Lose vision означало б «осліпнути».",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_003",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_tenses",
+      "text": "New contracts ______ with several universities last week.",
+      "options": [
+        {
+          "key": "A",
+          "text": "announced"
+        },
+        {
+          "key": "B",
+          "text": "have announced"
+        },
+        {
+          "key": "C",
+          "text": "were announced"
+        },
+        {
+          "key": "D",
+          "text": "are announcing"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "calque",
+      "anchor": "a_who_acts",
+      "explanation": "Контракти не оголошують самі — їх оголошують. Підмет не виконує дію, отже потрібен пасив. Маркер last week вказує на Past Simple: were announced.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_004",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "None of the companies is investing in ______ range of technologies.",
+      "options": [
+        {
+          "key": "A",
+          "text": "so a wide"
+        },
+        {
+          "key": "B",
+          "text": "such wide"
+        },
+        {
+          "key": "C",
+          "text": "such a wide"
+        },
+        {
+          "key": "D",
+          "text": "so wide"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "calque",
+      "anchor": "a_right_of_gap",
+      "explanation": "Range — злічуваний іменник в однині, тому артикль обов'язковий: such + a + прикметник + іменник. Українська конструкція «такий широкий спектр» артикля не має, звідси й помилка.",
+      "difficulty": 3,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_005",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "The assistant complained that all their work was in vain and they had learned ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "nothing"
+        },
+        {
+          "key": "B",
+          "text": "anything"
+        },
+        {
+          "key": "C",
+          "text": "something"
+        },
+        {
+          "key": "D",
+          "text": "everything"
+        }
+      ],
+      "correct": "A",
+      "trap_type": "level_shift",
+      "anchor": "a_right_of_gap",
+      "explanation": "У реченні немає граматичного заперечення (not, n't, never), тому заперечення несе саме слово: nothing. Anything вживається лише тоді, коли not уже присутнє. Заперечний зміст «in vain» не рахується.",
+      "difficulty": 3,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_006",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "The satellite is due to ______ in November.",
+      "options": [
+        {
+          "key": "A",
+          "text": "launched"
+        },
+        {
+          "key": "B",
+          "text": "be launched"
+        },
+        {
+          "key": "C",
+          "text": "have launched"
+        },
+        {
+          "key": "D",
+          "text": "be launching"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "level_shift",
+      "anchor": "a_who_acts",
+      "explanation": "Конструкція be due to вимагає інфінітива. Супутник запускають, а не він запускає, отже потрібен пасивний інфінітив: to be launched.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_tznk_001",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_paronyms",
+      "text": "Регулярне ______ математичних задач покращує пам'ять і концентрацію.",
+      "options": [
+        {
+          "key": "А",
+          "text": "розв'язок"
+        },
+        {
+          "key": "Б",
+          "text": "розв'язування"
+        },
+        {
+          "key": "В",
+          "text": "розв'язання"
+        },
+        {
+          "key": "Г",
+          "text": "розв'язка"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_ukr_norm",
+      "explanation": "Пам'ять покращує регулярний процес, а не одноразовий результат. Суфікс -ування позначає дію, що триває. Розв'язок — це відповідь до задачі, розв'язання — завершена дія, розв'язка — фінал сюжету.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_tznk_002",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_calques",
+      "text": "Дослідники виміряли рівень забруднення ______ спеціального обладнання.",
+      "options": [
+        {
+          "key": "А",
+          "text": "з допомогою"
+        },
+        {
+          "key": "Б",
+          "text": "при допомозі"
+        },
+        {
+          "key": "В",
+          "text": "за допомогою"
+        },
+        {
+          "key": "Г",
+          "text": "допомогою"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "calque",
+      "anchor": "a_ukr_norm",
+      "explanation": "«За допомогою» вживається, коли йдеться про засіб або знаряддя; «з допомогою» — про участь особи. «При допомозі» — калька, що не відповідає нормі.",
+      "difficulty": 1,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_tznk_003",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_syllogism",
+      "text": "Наявність фінансування є необхідною умовою проведення дослідження. Що логічно випливає з цього твердження?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Якщо є фінансування, дослідження буде проведено."
+        },
+        {
+          "key": "Б",
+          "text": "Якщо дослідження проведено, фінансування було."
+        },
+        {
+          "key": "В",
+          "text": "Якщо фінансування немає, дослідження все одно можливе."
+        },
+        {
+          "key": "Г",
+          "text": "Фінансування і дослідження не пов'язані."
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "reversed_implication",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "«X — необхідна умова Y» записується як Y → X: без фінансування дослідження неможливе. Отже, якщо дослідження проведено, фінансування було. Варіант А — розворот стрілки (заборонена операція).",
+      "difficulty": 3,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_tznk_004",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_syllogism",
+      "text": "Жодна з робіт не належить одночасно і до теоретичних, і до прикладних. Що з цього випливає?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Усі роботи є теоретичними або прикладними."
+        },
+        {
+          "key": "Б",
+          "text": "Кожна робота не є теоретичною або не є прикладною."
+        },
+        {
+          "key": "В",
+          "text": "Деякі роботи є теоретичними, а деякі прикладними."
+        },
+        {
+          "key": "Г",
+          "text": "Жодна робота не є ані теоретичною, ані прикладною."
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "За принципом де Моргана заперечення кон'юнкції перетворюється на диз'юнкцію: не (A і B) = не A або не B. Варіанти А і В не містять заперечення, тому принцип до них не застосовується.",
+      "difficulty": 3,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_tznk_005",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_fallacy",
+      "text": "«Після запуску реклами продажі зросли, отже саме реклама їх збільшила». Яку логічну хибу допущено?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Помилка узагальнення"
+        },
+        {
+          "key": "Б",
+          "text": "Хибна дилема"
+        },
+        {
+          "key": "В",
+          "text": "Post hoc: після цього — отже, через це"
+        },
+        {
+          "key": "Г",
+          "text": "Помилка розподілу"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "level_shift",
+      "anchor": "a_text_says",
+      "explanation": "Часова послідовність подій не доводить причиновості: зростання могло спричинити сезон, дії конкурентів чи інші чинники. Це класична хиба post hoc ergo propter hoc.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_yevv_001",
+      "exam": "yevv",
+      "block": "yevv_science",
+      "topic": "yevv_terms",
+      "text": "Яким чином наукове пізнання пов'язане з науковим знанням?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Відображає об'єктивний зміст науки"
+        },
+        {
+          "key": "Б",
+          "text": "Є процесом, результатом якого є наукове знання"
+        },
+        {
+          "key": "В",
+          "text": "Є результатом наукового знання"
+        },
+        {
+          "key": "Г",
+          "text": "Має форму завершених наукових концепцій"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "reversed_implication",
+      "anchor": "a_canonical",
+      "explanation": "Пізнання — це процес, знання — його результат. Варіант В розвертає цей зв'язок навпаки. Варіанти А і Г описують характеристики знання, а не зв'язок між поняттями.",
+      "difficulty": 1,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_yevv_002",
+      "exam": "yevv",
+      "block": "yevv_ethics",
+      "topic": "yevv_terms",
+      "text": "Дослідник змінив отримані експериментальні дані, щоб вони краще узгоджувалися з гіпотезою. Як кваліфікується таке порушення?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Фабрикація"
+        },
+        {
+          "key": "Б",
+          "text": "Самоплагіат"
+        },
+        {
+          "key": "В",
+          "text": "Фальсифікація"
+        },
+        {
+          "key": "Г",
+          "text": "Академічний плагіат"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Фальсифікація — свідома зміна або модифікація вже наявних даних. Фабрикація — вигадування даних, яких не існувало взагалі. Мнемоніка: фАбрикація — вигадав з нуля; фАЛЬСифікація — підробив наявне.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_yevv_003",
+      "exam": "yevv",
+      "block": "yevv_method",
+      "topic": "yevv_terms",
+      "text": "Яке визначення відповідає загальнонауковому рівню методології?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Дослідження на основі світоглядно-наукових принципів пізнання"
+        },
+        {
+          "key": "Б",
+          "text": "Сукупність методів дослідження, які застосовуються в тій чи іншій галузі знання"
+        },
+        {
+          "key": "В",
+          "text": "Формулювання загальних принципів, які визначають логіку знання"
+        },
+        {
+          "key": "Г",
+          "text": "Структура і зміст окремих галузей знання в їхній сукупності"
+        }
+      ],
+      "correct": "Г",
+      "trap_type": "level_shift",
+      "anchor": "a_canonical",
+      "explanation": "Маркер «у їхній сукупності» вказує на міжгалузевість, тобто загальнонауковий рівень. Варіант В описує філософський рівень (логіка знання як такого), варіант Б — конкретнонауковий (методи однієї галузі).",
+      "difficulty": 3,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_yevv_004",
+      "exam": "yevv",
+      "block": "yevv_org",
+      "topic": "yevv_terms",
+      "text": "Що з переліченого є предметом дослідження?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Процес або явище, що породжує проблемну ситуацію"
+        },
+        {
+          "key": "Б",
+          "text": "Кінцевий результат, якого прагне дослідник"
+        },
+        {
+          "key": "В",
+          "text": "Властивості та відношення об'єкта, які безпосередньо вивчаються"
+        },
+        {
+          "key": "Г",
+          "text": "Кроки, необхідні для досягнення мети"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "level_shift",
+      "anchor": "a_canonical",
+      "explanation": "Предмет вужчий за об'єкт і міститься в його межах. Варіант А — визначення об'єкта, Б — мети, Г — завдань. Мнемоніка: об'єкт — це поле, предмет — ділянка на ньому.",
+      "difficulty": 2,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_yevv_005",
+      "exam": "yevv",
+      "block": "yevv_method",
+      "topic": "yevv_terms",
+      "text": "Чим експеримент принципово відрізняється від спостереження?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Проводиться лише в лабораторних умовах"
+        },
+        {
+          "key": "Б",
+          "text": "Передбачає активне втручання та контроль умов"
+        },
+        {
+          "key": "В",
+          "text": "Дає лише кількісні результати"
+        },
+        {
+          "key": "Г",
+          "text": "Не потребує попередньої гіпотези"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "plausible_motive",
+      "anchor": "a_canonical",
+      "explanation": "Головна відмінність — активне втручання дослідника і керованість умов, які можна відтворити. Експеримент буває і польовим, і натурним, тому варіант А хибний.",
+      "difficulty": 1,
+      "created": "2026-08-03T10:00:00",
+      "updated": "2026-08-03T10:00:00"
+    },
+    {
+      "id": "q_eng_007",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "The company plans to ______ awareness of the new safety rules among its staff.",
+      "options": [
+        {
+          "key": "A",
+          "text": "raise"
+        },
+        {
+          "key": "B",
+          "text": "lift"
+        },
+        {
+          "key": "C",
+          "text": "grow"
+        },
+        {
+          "key": "D",
+          "text": "rise"
+        }
+      ],
+      "correct": "A",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Стала пара — raise awareness. Rise неперехідне (не бере додаток), lift і grow із awareness не поєднуються.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_008",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "Volunteers had to ______ a deadline set by the organisers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "reach"
+        },
+        {
+          "key": "B",
+          "text": "meet"
+        },
+        {
+          "key": "C",
+          "text": "catch"
+        },
+        {
+          "key": "D",
+          "text": "hold"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Meet a deadline — вкластися в строк. Reach вживається з conclusion/agreement, catch — з train/cold.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_009",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_phrasal",
+      "text": "It took the team two months to ______ a solution to the problem.",
+      "options": [
+        {
+          "key": "A",
+          "text": "come across"
+        },
+        {
+          "key": "B",
+          "text": "come round"
+        },
+        {
+          "key": "C",
+          "text": "come up with"
+        },
+        {
+          "key": "D",
+          "text": "come back for"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Come up with — вигадати, запропонувати. Come across означає натрапити випадково, а не створити.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_010",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_phrasal",
+      "text": "The dogs finally ______ up near the campsite after four days.",
+      "options": [
+        {
+          "key": "A",
+          "text": "appeared"
+        },
+        {
+          "key": "B",
+          "text": "showed"
+        },
+        {
+          "key": "C",
+          "text": "got"
+        },
+        {
+          "key": "D",
+          "text": "went"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "close_synonym",
+      "anchor": "a_right_of_gap",
+      "explanation": "Show up / turn up — з'явитися. Appeared має те саме значення, але не утворює фразового дієслова з up.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_011",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_prepositions",
+      "text": "Tourists are asked not to ______ with the birds during the nesting season.",
+      "options": [
+        {
+          "key": "A",
+          "text": "disturb"
+        },
+        {
+          "key": "B",
+          "text": "interfere"
+        },
+        {
+          "key": "C",
+          "text": "bother"
+        },
+        {
+          "key": "D",
+          "text": "trouble"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "close_synonym",
+      "anchor": "a_right_of_gap",
+      "explanation": "Прийменник with після пропуску вимагає interfere with. Disturb перехідне і вживається без прийменника.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_012",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "Only one species of this butterfly can ______ in Europe.",
+      "options": [
+        {
+          "key": "A",
+          "text": "see"
+        },
+        {
+          "key": "B",
+          "text": "be found"
+        },
+        {
+          "key": "C",
+          "text": "find"
+        },
+        {
+          "key": "D",
+          "text": "be seeing"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "level_shift",
+      "anchor": "a_who_acts",
+      "explanation": "Види не знаходять себе — їх знаходять. Сталий вираз to be found означає «зустрічатися, водитися десь».",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_013",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "The programme aims to protect wildlife, so ______ of natural habitats is its priority.",
+      "options": [
+        {
+          "key": "A",
+          "text": "rescue"
+        },
+        {
+          "key": "B",
+          "text": "salvation"
+        },
+        {
+          "key": "C",
+          "text": "conservation"
+        },
+        {
+          "key": "D",
+          "text": "reservation"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Conservation — тривале збереження природи й ресурсів. Rescue — короткострокова рятувальна операція.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_014",
+      "exam": "yevi_eng",
+      "block": "eng_vocab",
+      "topic": "eng_collocations",
+      "text": "We had almost no fuel left, so we decided to ______ a risk and drive on.",
+      "options": [
+        {
+          "key": "A",
+          "text": "make"
+        },
+        {
+          "key": "B",
+          "text": "do"
+        },
+        {
+          "key": "C",
+          "text": "take"
+        },
+        {
+          "key": "D",
+          "text": "give"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "close_synonym",
+      "anchor": "a_collocation",
+      "explanation": "Take a risk — ризикувати. Make дружить з decision і mistake, do — з research і harm.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_015",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_tenses",
+      "text": "By the time the rescuers arrived, the climbers ______ the shelter themselves.",
+      "options": [
+        {
+          "key": "A",
+          "text": "reached"
+        },
+        {
+          "key": "B",
+          "text": "have reached"
+        },
+        {
+          "key": "C",
+          "text": "had reached"
+        },
+        {
+          "key": "D",
+          "text": "were reaching"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "level_shift",
+      "anchor": "a_right_of_gap",
+      "explanation": "Маркер by the time вказує на дію, що сталася раніше за іншу минулу дію, — це Past Perfect.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_016",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_tenses",
+      "text": "If the trial ______ successful, the technology will be used in other cities.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will be"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "would be"
+        },
+        {
+          "key": "D",
+          "text": "was"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "calque",
+      "anchor": "a_right_of_gap",
+      "explanation": "В if-частині умовного речення не вживаються will і would, навіть якщо йдеться про майбутнє.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_017",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "The scheme will make it easier ______ between the two districts.",
+      "options": [
+        {
+          "key": "A",
+          "text": "travelling"
+        },
+        {
+          "key": "B",
+          "text": "travel"
+        },
+        {
+          "key": "C",
+          "text": "to travel"
+        },
+        {
+          "key": "D",
+          "text": "travelled"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "level_shift",
+      "anchor": "a_right_of_gap",
+      "explanation": "Після прикметника (зокрема у вищому ступені) вживається інфінітив з to. Виняток — busy doing і worth doing.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_018",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "Songs ______ in Spanish now appear regularly in the global charts.",
+      "options": [
+        {
+          "key": "A",
+          "text": "which sung"
+        },
+        {
+          "key": "B",
+          "text": "sung"
+        },
+        {
+          "key": "C",
+          "text": "singing"
+        },
+        {
+          "key": "D",
+          "text": "are sung"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "level_shift",
+      "anchor": "a_who_acts",
+      "explanation": "Підрядне which are sung згортається в дієприкметниковий зворот: прибираються два слова, лишається третя форма (пасив).",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_019",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "Three music genres ______ their popularity grow last year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "saw"
+        },
+        {
+          "key": "B",
+          "text": "have seen"
+        },
+        {
+          "key": "C",
+          "text": "were seeing"
+        },
+        {
+          "key": "D",
+          "text": "seen"
+        }
+      ],
+      "correct": "A",
+      "trap_type": "level_shift",
+      "anchor": "a_right_of_gap",
+      "explanation": "Конструкція see somebody do: після see вживається гола форма дієслова (grow). Маркер last year дає Past Simple.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_020",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "Home computers became widely available in ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "1980s"
+        },
+        {
+          "key": "B",
+          "text": "the 1980"
+        },
+        {
+          "key": "C",
+          "text": "the 1980s"
+        },
+        {
+          "key": "D",
+          "text": "1980's"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "calque",
+      "anchor": "a_right_of_gap",
+      "explanation": "Десятиліття пишеться з артиклем і закінченням -s: the 1980s. Окремий рік — без артикля (in 1980).",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_021",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "Edison tried two ______ different materials before finding the right one.",
+      "options": [
+        {
+          "key": "A",
+          "text": "thousands"
+        },
+        {
+          "key": "B",
+          "text": "thousand"
+        },
+        {
+          "key": "C",
+          "text": "thousands of"
+        },
+        {
+          "key": "D",
+          "text": "thousand of"
+        }
+      ],
+      "correct": "B",
+      "trap_type": "calque",
+      "anchor": "a_right_of_gap",
+      "explanation": "Після числівника hundred/thousand/million вживаються в однині й без of. Форма thousands of — коли числа немає.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_022",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_structures",
+      "text": "We have come a long way and we have learned ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a lot of"
+        },
+        {
+          "key": "B",
+          "text": "many of"
+        },
+        {
+          "key": "C",
+          "text": "a lot"
+        },
+        {
+          "key": "D",
+          "text": "much of"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "level_shift",
+      "anchor": "a_right_of_gap",
+      "explanation": "Після пропуску стоїть крапка — іменника немає, отже of зайве. A lot самостійно означає «багато».",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_eng_023",
+      "exam": "yevi_eng",
+      "block": "eng_grammar",
+      "topic": "eng_tenses",
+      "text": "The plan ______ to come into force next January.",
+      "options": [
+        {
+          "key": "A",
+          "text": "expects"
+        },
+        {
+          "key": "B",
+          "text": "is expecting"
+        },
+        {
+          "key": "C",
+          "text": "is expected"
+        },
+        {
+          "key": "D",
+          "text": "has expected"
+        }
+      ],
+      "correct": "C",
+      "trap_type": "calque",
+      "anchor": "a_who_acts",
+      "explanation": "Безособовий пасив: іменник + is expected + інфінітив. План не очікує сам — очікують від нього.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_006",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_paronyms",
+      "text": "Виступ був ______, але жодної нової думки доповідач не запропонував.",
+      "options": [
+        {
+          "key": "А",
+          "text": "ефективним"
+        },
+        {
+          "key": "Б",
+          "text": "ефектним"
+        },
+        {
+          "key": "В",
+          "text": "ефемерним"
+        },
+        {
+          "key": "Г",
+          "text": "дефектним"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_ukr_norm",
+      "explanation": "Ефектний — той, що справляє враження. Ефективний — той, що дає результат; за змістом речення результату якраз не було.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_007",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_paronyms",
+      "text": "До ______ справи працівника додали копії дипломів і сертифікатів.",
+      "options": [
+        {
+          "key": "А",
+          "text": "особистої"
+        },
+        {
+          "key": "Б",
+          "text": "особової"
+        },
+        {
+          "key": "В",
+          "text": "особливої"
+        },
+        {
+          "key": "Г",
+          "text": "особистісної"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_ukr_norm",
+      "explanation": "Особова справа — усталений термін кадрового діловодства. Особистий стосується приватного життя.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_008",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_calques",
+      "text": "Захід проведено ______ затвердженого плану роботи.",
+      "options": [
+        {
+          "key": "А",
+          "text": "згідно плану"
+        },
+        {
+          "key": "Б",
+          "text": "згідно з планом"
+        },
+        {
+          "key": "В",
+          "text": "згідно до плану"
+        },
+        {
+          "key": "Г",
+          "text": "у згоді плану"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "calque",
+      "anchor": "a_ukr_norm",
+      "explanation": "Нормативна конструкція — згідно з чим. Варіант «згідно плану» є калькою.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_009",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_calques",
+      "text": "Студенти мають ______ участь у щорічній конференції.",
+      "options": [
+        {
+          "key": "А",
+          "text": "приймати"
+        },
+        {
+          "key": "Б",
+          "text": "брати"
+        },
+        {
+          "key": "В",
+          "text": "робити"
+        },
+        {
+          "key": "Г",
+          "text": "мати"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "calque",
+      "anchor": "a_ukr_norm",
+      "explanation": "Українська норма — брати участь. «Приймати участь» — калька з російської.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_010",
+      "exam": "yevi_tznk",
+      "block": "tznk_micro",
+      "topic": "tznk_paronyms",
+      "text": "Комісія розглянула ______ становище підприємства за минулий рік.",
+      "options": [
+        {
+          "key": "А",
+          "text": "економне"
+        },
+        {
+          "key": "Б",
+          "text": "економічне"
+        },
+        {
+          "key": "В",
+          "text": "ощадливе"
+        },
+        {
+          "key": "Г",
+          "text": "економічніше"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_ukr_norm",
+      "explanation": "Економічний — той, що стосується економіки. Економний і ощадливий описують того, хто ощадливо витрачає.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_011",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_syllogism",
+      "text": "Твердження: «Усі учасники конкурсу подали заявки вчасно». Яке судження є його запереченням?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Жоден учасник не подав заявку вчасно"
+        },
+        {
+          "key": "Б",
+          "text": "Деякі учасники не подали заявку вчасно"
+        },
+        {
+          "key": "В",
+          "text": "Усі учасники подали заявки невчасно"
+        },
+        {
+          "key": "Г",
+          "text": "Більшість учасників подали заявки вчасно"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "Антитезою загального судження може бути лише часткове із запереченням: усі → деякі не.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_012",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_fallacy",
+      "text": "«Ця компанія посідає перше місце в галузі, отже кожен її працівник — найкращий фахівець». Яку хибу допущено?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Помилка узагальнення"
+        },
+        {
+          "key": "Б",
+          "text": "Post hoc"
+        },
+        {
+          "key": "В",
+          "text": "Помилка розподілу"
+        },
+        {
+          "key": "Г",
+          "text": "Хибна дилема"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "level_shift",
+      "anchor": "a_text_says",
+      "explanation": "Помилка розподілу: властивість цілого автоматично переноситься на його частини.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_013",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_fallacy",
+      "text": "Аргумент: заборона автомобілів у центрі знизить забруднення. Яке твердження найбільше ПОСЛАБЛЮЄ цей аргумент?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Мешканці центру підтримують заборону"
+        },
+        {
+          "key": "Б",
+          "text": "Основне джерело забруднення — промислові підприємства за містом"
+        },
+        {
+          "key": "В",
+          "text": "Подібні заборони діють у кількох європейських столицях"
+        },
+        {
+          "key": "Г",
+          "text": "Кількість автомобілів у місті щороку зростає"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_text_says",
+      "explanation": "Послаблює те, що розриває ланку «автомобілі → забруднення». Якщо головне джерело інше, заборона мало що змінить.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_014",
+      "exam": "yevi_tznk",
+      "block": "tznk_logic",
+      "topic": "tznk_syllogism",
+      "text": "Усі сертифіковані пристрої пройшли перевірку. Деякі пристрої партії не пройшли перевірки. Що випливає?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Усі пристрої партії сертифіковані"
+        },
+        {
+          "key": "Б",
+          "text": "Деякі пристрої партії не сертифіковані"
+        },
+        {
+          "key": "В",
+          "text": "Жоден пристрій партії не сертифікований"
+        },
+        {
+          "key": "Г",
+          "text": "Нічого не випливає"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "Схема: усі A є B; деякі C не є B, отже деякі C не є A.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_015",
+      "exam": "yevi_tznk",
+      "block": "tznk_analyt",
+      "topic": null,
+      "text": "У коробці лежать картки 12 різних кольорів. Скільки карток треба витягнути навмання, щоб гарантовано отримати дві однакового кольору?",
+      "options": [
+        {
+          "key": "А",
+          "text": "12"
+        },
+        {
+          "key": "Б",
+          "text": "13"
+        },
+        {
+          "key": "В",
+          "text": "24"
+        },
+        {
+          "key": "Г",
+          "text": "6"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "Принцип Діріхле: у найгіршому випадку перші 12 карток будуть різних кольорів, тож 13-та неодмінно повторить колір.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_016",
+      "exam": "yevi_tznk",
+      "block": "tznk_analyt",
+      "topic": null,
+      "text": "Ціну товару спершу знизили на 20%, а потім підвищили на 20%. Як змінилася підсумкова ціна?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Не змінилася"
+        },
+        {
+          "key": "Б",
+          "text": "Зросла на 4%"
+        },
+        {
+          "key": "В",
+          "text": "Зменшилася на 4%"
+        },
+        {
+          "key": "Г",
+          "text": "Зменшилася на 2%"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "plausible_motive",
+      "anchor": "a_text_says",
+      "explanation": "Множники не компенсують один одного: 0,8 × 1,2 = 0,96, тобто ціна на 4% нижча за початкову.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_tznk_017",
+      "exam": "yevi_tznk",
+      "block": "tznk_analyt",
+      "topic": null,
+      "text": "У групі 40 студентів: 25 вивчають англійську, 18 — німецьку, 7 — обидві мови. Скільки не вивчають жодної?",
+      "options": [
+        {
+          "key": "А",
+          "text": "4"
+        },
+        {
+          "key": "Б",
+          "text": "5"
+        },
+        {
+          "key": "В",
+          "text": "2"
+        },
+        {
+          "key": "Г",
+          "text": "9"
+        }
+      ],
+      "correct": "А",
+      "trap_type": "level_shift",
+      "anchor": "a_necessary_sufficient",
+      "explanation": "За формулою включень-виключень: 25 + 18 − 7 = 36 вивчають хоча б одну мову. Отже 40 − 36 = 4.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_006",
+      "exam": "yevv",
+      "block": "yevv_science",
+      "topic": "yevv_terms",
+      "text": "Згідно з якою концепцією істина є відповідністю знання дійсності?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Когерентною"
+        },
+        {
+          "key": "Б",
+          "text": "Конвенційною"
+        },
+        {
+          "key": "В",
+          "text": "Кореспондентською"
+        },
+        {
+          "key": "Г",
+          "text": "Прагматичною"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Кореспондентська (класична) теорія визначає істину як відповідність. Когерентна — як узгодженість, конвенційна — як угоду, прагматична — як корисність.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_007",
+      "exam": "yevv",
+      "block": "yevv_science",
+      "topic": "yevv_terms",
+      "text": "За К. Поппером, теорія є науковою, якщо вона",
+      "options": [
+        {
+          "key": "А",
+          "text": "підтверджена якнайбільшою кількістю фактів"
+        },
+        {
+          "key": "Б",
+          "text": "принципово може бути спростована досвідом"
+        },
+        {
+          "key": "В",
+          "text": "визнана більшістю наукової спільноти"
+        },
+        {
+          "key": "Г",
+          "text": "має практичне застосування"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "plausible_motive",
+      "anchor": "a_canonical",
+      "explanation": "Критерій демаркації Поппера — фальсифікованість. Теорія, що пояснює будь-який результат і не допускає спростування, не є науковою.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_008",
+      "exam": "yevv",
+      "block": "yevv_method",
+      "topic": "yevv_terms",
+      "text": "Який метод полягає у створенні об'єктів, що не існують у дійсності, — на кшталт матеріальної точки чи ідеального газу?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Абстрагування"
+        },
+        {
+          "key": "Б",
+          "text": "Формалізація"
+        },
+        {
+          "key": "В",
+          "text": "Ідеалізація"
+        },
+        {
+          "key": "Г",
+          "text": "Моделювання"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Ідеалізація створює гранично спрощені об'єкти, яких у дійсності немає. Абстрагування лише відкидає несуттєві ознаки реальних об'єктів.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_009",
+      "exam": "yevv",
+      "block": "yevv_method",
+      "topic": "yevv_terms",
+      "text": "Яка обов'язкова вимога до коректного застосування методу порівняння?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Об'єкти мають належати до однієї галузі науки"
+        },
+        {
+          "key": "Б",
+          "text": "Порівнюються однорідні об'єкти за суттєвими ознаками"
+        },
+        {
+          "key": "В",
+          "text": "Порівняння проводиться лише в лабораторних умовах"
+        },
+        {
+          "key": "Г",
+          "text": "Кількість об'єктів має бути парною"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "plausible_motive",
+      "anchor": "a_canonical",
+      "explanation": "Порівнювати можна лише однорідні об'єкти й лише за суттєвими для завдання ознаками — інакше висновок буде некоректним.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_010",
+      "exam": "yevv",
+      "block": "yevv_org",
+      "topic": "yevv_terms",
+      "text": "Формулювання «набуло подальшого розвитку» у наукових роботах позначає",
+      "options": [
+        {
+          "key": "А",
+          "text": "принципово нові результати"
+        },
+        {
+          "key": "Б",
+          "text": "розширення й доповнення вже відомого"
+        },
+        {
+          "key": "В",
+          "text": "покращення відомого методу"
+        },
+        {
+          "key": "Г",
+          "text": "практичне значення роботи"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Три стандартні формули новизни: «вперше» — нові результати, «удосконалено» — покращення відомого, «набуло подальшого розвитку» — розширення й доповнення.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_011",
+      "exam": "yevv",
+      "block": "yevv_org",
+      "topic": "yevv_terms",
+      "text": "Обговорення результатів дослідження на конференціях і в публікаціях називається",
+      "options": [
+        {
+          "key": "А",
+          "text": "впровадженням"
+        },
+        {
+          "key": "Б",
+          "text": "апробацією"
+        },
+        {
+          "key": "В",
+          "text": "верифікацією"
+        },
+        {
+          "key": "Г",
+          "text": "рецензуванням"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Апробація — публічне обговорення й перевірка результатів. Впровадження — практичне використання, що підтверджується актами.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_012",
+      "exam": "yevv",
+      "block": "yevv_ethics",
+      "topic": "yevv_terms",
+      "text": "Науковець повторно опублікував власні раніше оприлюднені результати як нові. Це",
+      "options": [
+        {
+          "key": "А",
+          "text": "академічний плагіат"
+        },
+        {
+          "key": "Б",
+          "text": "фабрикація"
+        },
+        {
+          "key": "В",
+          "text": "самоплагіат"
+        },
+        {
+          "key": "Г",
+          "text": "обман"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Самоплагіат — оприлюднення власних раніше опублікованих результатів як нових. Плагіат стосується чужих результатів.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_013",
+      "exam": "yevv",
+      "block": "yevv_ethics",
+      "topic": "yevv_terms",
+      "text": "Який принцип академічної доброчесності означає відповідальність за весь цикл власного дослідження — від задуму до публікації?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Повага"
+        },
+        {
+          "key": "Б",
+          "text": "Справедливість"
+        },
+        {
+          "key": "В",
+          "text": "Відповідальність"
+        },
+        {
+          "key": "Г",
+          "text": "Довіра"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "level_shift",
+      "anchor": "a_canonical",
+      "explanation": "Відповідальність стосується власного повного циклу дослідження та його якості. Повага спрямована на інших і їхній внесок.",
+      "difficulty": 2,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_014",
+      "exam": "yevv",
+      "block": "yevv_science",
+      "topic": "yevv_terms",
+      "text": "Що відрізняє науковий факт від факту дійсності?",
+      "options": [
+        {
+          "key": "А",
+          "text": "Науковий факт завжди має кількісне вираження"
+        },
+        {
+          "key": "Б",
+          "text": "Науковий факт — це зафіксоване й перевірене знання про подію"
+        },
+        {
+          "key": "В",
+          "text": "Факт дійсності стосується лише природних явищ"
+        },
+        {
+          "key": "Г",
+          "text": "Між ними немає різниці"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "level_shift",
+      "anchor": "a_canonical",
+      "explanation": "Факт дійсності — подія, що існує незалежно від пізнання. Науковий факт — достовірно встановлене та описане мовою науки знання про неї.",
+      "difficulty": 3,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_015",
+      "exam": "yevv",
+      "block": "yevv_method",
+      "topic": "yevv_terms",
+      "text": "Дослідження, спрямоване на одержання нових знань про закономірності без обов'язкової практичної мети, є",
+      "options": [
+        {
+          "key": "А",
+          "text": "прикладним"
+        },
+        {
+          "key": "Б",
+          "text": "фундаментальним"
+        },
+        {
+          "key": "В",
+          "text": "науково-технічною розробкою"
+        },
+        {
+          "key": "Г",
+          "text": "пошуковим"
+        }
+      ],
+      "correct": "Б",
+      "trap_type": "close_synonym",
+      "anchor": "a_canonical",
+      "explanation": "Фундаментальні дослідження дають нові знання про закономірності; прикладні спрямовані на практичне використання.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    },
+    {
+      "id": "q_yevv_016",
+      "exam": "yevv",
+      "block": "yevv_org",
+      "topic": "yevv_terms",
+      "text": "Скільки триває навчання в аспірантурі для здобуття ступеня доктора філософії?",
+      "options": [
+        {
+          "key": "А",
+          "text": "2 роки"
+        },
+        {
+          "key": "Б",
+          "text": "3 роки"
+        },
+        {
+          "key": "В",
+          "text": "4 роки"
+        },
+        {
+          "key": "Г",
+          "text": "5 років"
+        }
+      ],
+      "correct": "В",
+      "trap_type": "level_shift",
+      "anchor": "a_canonical",
+      "explanation": "Аспірантура для здобуття PhD — чотири роки. Докторантура для здобуття ступеня доктора наук — два роки.",
+      "difficulty": 1,
+      "created": "2026-08-03T14:00:00",
+      "updated": "2026-08-03T14:00:00"
+    }
+  ]
+}

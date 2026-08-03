@@ -1,0 +1,144 @@
+{% extends "base.html" %}
+
+{% block title %}Робочий стіл — Тренажер{% endblock %}
+{% block page_name %}Робочий стіл{% endblock %}
+
+{% block topbar_extra %}
+<a href="{% url 'quiz:start' %}" class="btn btn-primary btn-sm">Пройти тест</a>
+{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Вітаємо, {{ user.username }}</h1>
+  <p>Ось як просувається ваша підготовка.</p>
+</div>
+
+<div class="grid grid-4 mb-3">
+  <div class="stat">
+    <div class="stat-label">Останній результат</div>
+    <div class="stat-value">{{ stats.last }}<span class="dim" style="font-size:1rem">%</span></div>
+    <div class="stat-note">
+      {% if stats.trend > 0 %}<span class="stat-up">↑ +{{ stats.trend }} до попереднього</span>
+      {% elif stats.trend < 0 %}<span class="stat-down">↓ {{ stats.trend }} до попереднього</span>
+      {% else %}без змін{% endif %}
+    </div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Найкращий</div>
+    <div class="stat-value">{{ stats.best }}<span class="dim" style="font-size:1rem">%</span></div>
+    <div class="stat-note">за весь час</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Точність</div>
+    <div class="stat-value">{{ stats.accuracy }}<span class="dim" style="font-size:1rem">%</span></div>
+    <div class="stat-note">{{ stats.correct }} з {{ stats.answered }} відповідей</div>
+  </div>
+  <div class="stat">
+    <div class="stat-label">Спроб пройдено</div>
+    <div class="stat-value">{{ stats.attempts }}</div>
+    <div class="stat-note">завершених тестів</div>
+  </div>
+</div>
+
+<div class="grid grid-2">
+  <div class="card">
+    <div class="card-head">
+      <h2>Найслабші блоки</h2>
+      <a href="{% url 'quiz:start' %}" class="btn btn-ghost btn-sm">Тренувати</a>
+    </div>
+    {% if stats.weak_blocks %}
+      {% for b in stats.weak_blocks %}
+      <div class="mb-2">
+        <div class="row-between mb-1">
+          <span class="strong small">{{ b.title }}</span>
+          <span class="mono small dim">{{ b.accuracy }}% · {{ b.total }} відп.</span>
+        </div>
+        <div class="progress">
+          <div class="progress-bar {% if b.accuracy < 50 %}is-err{% elif b.accuracy > 80 %}is-ok{% endif %}"
+               style="width: {{ b.accuracy }}%"></div>
+        </div>
+      </div>
+      {% endfor %}
+    {% else %}
+      <div class="empty">
+        <div class="empty-title">Ще немає даних</div>
+        <p class="small mb-2">Пройдіть перший тест, щоб побачити, які блоки потребують уваги.</p>
+        <a href="{% url 'quiz:start' %}" class="btn btn-primary btn-sm">Почати</a>
+      </div>
+    {% endif %}
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <h2>Причини помилок</h2>
+      <a href="{% url 'quiz:errors' %}" class="btn btn-ghost btn-sm">Зошит помилок</a>
+    </div>
+    {% if causes %}
+      <div class="table-wrap">
+        <table>
+          <tbody>
+          {% for c in causes %}
+            <tr>
+              <td>{{ c.label }}</td>
+              <td class="mono strong" style="text-align:right; width:60px">{{ c.count }}</td>
+            </tr>
+          {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="small dim mt-2 mb-0">
+        Найбільша категорія показує, куди спрямувати підготовку: матеріал, техніку чи темп.
+      </p>
+    {% else %}
+      <div class="empty">
+        <div class="empty-title">Помилок ще немає</div>
+        <p class="small mb-0">Тут з'явиться розподіл причин, коли ви пройдете тести.</p>
+      </div>
+    {% endif %}
+  </div>
+</div>
+
+<div class="card mt-2">
+  <div class="card-head">
+    <h2>Останні спроби</h2>
+    <a href="{% url 'quiz:history' %}" class="btn btn-ghost btn-sm">Уся історія</a>
+  </div>
+  {% if recent %}
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Дата</th><th>Напрям</th><th>Результат</th><th></th></tr>
+      </thead>
+      <tbody>
+      {% for a in recent %}
+        <tr>
+          <td class="mono small">{{ a.started|slice:":10" }}</td>
+          <td>{{ a.exam_title }}</td>
+          <td>
+            {% if a.finished %}
+              <span class="badge {% if a.score >= 80 %}badge-ok{% elif a.score < 50 %}badge-err{% else %}badge-amber{% endif %}">{{ a.score }}%</span>
+            {% else %}
+              <span class="badge">не завершено</span>
+            {% endif %}
+          </td>
+          <td style="text-align:right">
+            {% if a.finished %}
+              <a href="{% url 'quiz:result' a.id %}" class="btn btn-ghost btn-sm">Розбір</a>
+            {% else %}
+              <a href="{% url 'quiz:run' a.id 1 %}" class="btn btn-primary btn-sm">Продовжити</a>
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <div class="empty">
+    <div class="empty-title">Спроб поки немає</div>
+    <p class="small mb-2">Почніть із короткого тесту на 10 питань.</p>
+    <a href="{% url 'quiz:start' %}" class="btn btn-primary">Пройти тест</a>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

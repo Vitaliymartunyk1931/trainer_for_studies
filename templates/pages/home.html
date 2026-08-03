@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}Тренажер ЄВІ та ЄВВ — підготовка з розбором помилок{% endblock %}
+
+{% block public_content %}
+<section class="hero">
+  <span class="eyebrow">ЄВІ · ТЗНК · ЄВВ</span>
+  <h1>Тренажер, який показує не лише «неправильно», а й «чому»</h1>
+  <p class="hero-lead">
+    Кожна помилка потрапляє до зошита з причиною і правилом-протиотрутою.
+    Тому наступного разу та сама пастка вже не спрацює.
+  </p>
+  <div class="hero-actions">
+    <a href="{% url 'accounts:register' %}" class="btn btn-primary btn-lg">Почати підготовку</a>
+    <a href="{% url 'accounts:login' %}" class="btn btn-ghost btn-lg">У мене вже є акаунт</a>
+  </div>
+</section>
+
+<section class="container mt-3" style="padding: 34px 20px 50px">
+  <div class="grid grid-3 mb-3">
+    <div class="stat">
+      <div class="stat-label">Питань у базі</div>
+      <div class="stat-value">{{ question_count }}</div>
+      <div class="stat-note">з розборами й типами пасток</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Матеріалів</div>
+      <div class="stat-value">{{ material_count }}</div>
+      <div class="stat-note">теорія й техніки виконання</div>
+    </div>
+    <div class="stat">
+      <div class="stat-label">Напрямів</div>
+      <div class="stat-value">{{ exams|length }}</div>
+      <div class="stat-note">англійська, ТЗНК, методологія</div>
+    </div>
+  </div>
+
+  <h2 class="mt-3">Як це працює</h2>
+  <div class="grid grid-3">
+    <div class="card">
+      <span class="badge badge-accent mb-1">Крок 1</span>
+      <h3>Проходите тест</h3>
+      <p class="dim mb-0">Обираєте іспит, блок і кількість питань. Таймер рахує ваш темп —
+      щоб бачити, де ви поспішаєте.</p>
+    </div>
+    <div class="card">
+      <span class="badge badge-amber mb-1">Крок 2</span>
+      <h3>Позначаєте причину</h3>
+      <p class="dim mb-0">Помилилися — обираєте, чому: не знав матеріалу, потрапив у пастку,
+      поспішив чи змінив правильну відповідь.</p>
+    </div>
+    <div class="card">
+      <span class="badge badge-ok mb-1">Крок 3</span>
+      <h3>Отримуєте якір</h3>
+      <p class="dim mb-0">До кожної помилки тренажер показує правило, яке не дасть
+      повторити її на іспиті.</p>
+    </div>
+  </div>
+
+  <h2 class="mt-3">Напрями підготовки</h2>
+  <div class="grid grid-3">
+    {% for e in exams %}
+    <div class="card">
+      <h3>{{ e.title }}</h3>
+      <p class="dim small mb-0">{{ e.description }}</p>
+    </div>
+    {% empty %}
+    <p class="dim">Напрями ще не додані.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

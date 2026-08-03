@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Профіль{% endblock %}
+{% block page_name %}Профіль{% endblock %}
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">{{ user.username }}</h1>
+  <p>Обліковий запис і зведені показники.</p>
+</div>
+
+<div class="grid grid-2">
+  <div class="card">
+    <h2>Обліковий запис</h2>
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr><td class="dim">Ім'я користувача</td><td class="strong">{{ user.username }}</td></tr>
+          <tr><td class="dim">Пошта</td><td>{{ user.email|default:"не вказано" }}</td></tr>
+          <tr><td class="dim">Зареєстровано</td><td class="mono small">{{ user.date_joined|date:"d.m.Y" }}</td></tr>
+          <tr><td class="dim">Права</td><td>{% if user.is_staff %}<span class="badge badge-accent">Адміністратор</span>{% else %}<span class="badge">Учасник</span>{% endif %}</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Показники</h2>
+    <div class="grid grid-2">
+      <div class="stat"><div class="stat-label">Спроб</div><div class="stat-value">{{ stats.attempts }}</div></div>
+      <div class="stat"><div class="stat-label">Точність</div><div class="stat-value">{{ stats.accuracy }}%</div></div>
+      <div class="stat"><div class="stat-label">Найкращий</div><div class="stat-value">{{ stats.best }}%</div></div>
+      <div class="stat"><div class="stat-label">Відповідей</div><div class="stat-value">{{ stats.answered }}</div></div>
+    </div>
+  </div>
+</div>
+{% endblock %}

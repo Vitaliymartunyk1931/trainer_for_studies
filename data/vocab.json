@@ -1,0 +1,1126 @@
+{
+  "decks": [
+    {
+      "code": "eng_colloc",
+      "exam": "yevi_eng",
+      "title": "Колокації",
+      "description": "Сталі словосполучення make/do/take/have"
+    },
+    {
+      "code": "eng_phrasal",
+      "exam": "yevi_eng",
+      "title": "Фразові дієслова",
+      "description": "Дієслово + прийменник"
+    },
+    {
+      "code": "eng_prep",
+      "exam": "yevi_eng",
+      "title": "Прийменники",
+      "description": "Слова з обов'язковими прийменниками"
+    },
+    {
+      "code": "eng_pairs",
+      "exam": "yevi_eng",
+      "title": "Пари, що плутають",
+      "description": "Близькі слова з різними значеннями"
+    },
+    {
+      "code": "tznk_paronym",
+      "exam": "yevi_tznk",
+      "title": "Пароніми",
+      "description": "Схожі за звучанням, різні за значенням"
+    },
+    {
+      "code": "tznk_calque",
+      "exam": "yevi_tznk",
+      "title": "Кальки",
+      "description": "Ненормативні конструкції та їх заміни"
+    },
+    {
+      "code": "tznk_phraseo",
+      "exam": "yevi_tznk",
+      "title": "Фразеологізми",
+      "description": "Усталені вирази та їх значення"
+    },
+    {
+      "code": "yevv_terms",
+      "exam": "yevv",
+      "title": "Терміни методології",
+      "description": "Слизькі пари наукових понять"
+    }
+  ],
+  "cards": [
+    {
+      "deck": "eng_colloc",
+      "front": "make a decision",
+      "back": "ухвалити рішення",
+      "example": "They had to make a difficult decision.",
+      "note": "не «do a decision»",
+      "id": "v_001"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "do research",
+      "back": "проводити дослідження",
+      "example": "She does research on climate change.",
+      "note": "не «make research»",
+      "id": "v_002"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "take part in",
+      "back": "брати участь у",
+      "example": "He took part in the conference.",
+      "note": "",
+      "id": "v_003"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "take into account",
+      "back": "брати до уваги",
+      "example": "We must take the costs into account.",
+      "note": "",
+      "id": "v_004"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "have an impact on",
+      "back": "впливати на",
+      "example": "The reform had an impact on schools.",
+      "note": "",
+      "id": "v_005"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "pay attention to",
+      "back": "звертати увагу на",
+      "example": "Pay attention to the preposition.",
+      "note": "",
+      "id": "v_006"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "reach a conclusion",
+      "back": "дійти висновку",
+      "example": "The team reached a clear conclusion.",
+      "note": "також draw a conclusion",
+      "id": "v_007"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "meet a deadline",
+      "back": "вкластися в строк",
+      "example": "She always meets her deadlines.",
+      "note": "",
+      "id": "v_008"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "meet requirements",
+      "back": "відповідати вимогам",
+      "example": "The paper meets all requirements.",
+      "note": "",
+      "id": "v_009"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "raise awareness",
+      "back": "підвищувати обізнаність",
+      "example": "The campaign raised awareness of the issue.",
+      "note": "",
+      "id": "v_010"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "conduct a survey",
+      "back": "проводити опитування",
+      "example": "They conducted a survey among students.",
+      "note": "також carry out / lead a survey",
+      "id": "v_011"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "catch sight of",
+      "back": "раптово побачити",
+      "example": "He caught sight of her in the crowd.",
+      "note": "дзеркальне до lose sight of",
+      "id": "v_012"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "lose sight of",
+      "back": "втратити з поля зору",
+      "example": "In the fog he lost sight of the group.",
+      "note": "lose vision = осліпнути",
+      "id": "v_013"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "give rise to",
+      "back": "породжувати, спричиняти",
+      "example": "The decision gave rise to protests.",
+      "note": "",
+      "id": "v_014"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "play a key role",
+      "back": "відігравати ключову роль",
+      "example": "Motivation plays a key role in learning.",
+      "note": "",
+      "id": "v_015"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "set an example",
+      "back": "подавати приклад",
+      "example": "Teachers should set an example.",
+      "note": "",
+      "id": "v_016"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "face a challenge",
+      "back": "стикатися з викликом",
+      "example": "The city faces a serious challenge.",
+      "note": "",
+      "id": "v_017"
+    },
+    {
+      "deck": "eng_colloc",
+      "front": "gain experience",
+      "back": "набувати досвіду",
+      "example": "She gained experience abroad.",
+      "note": "",
+      "id": "v_018"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "come up with",
+      "back": "вигадати, запропонувати",
+      "example": "They came up with a clever solution.",
+      "note": "",
+      "id": "v_019"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "come across",
+      "back": "натрапити випадково",
+      "example": "I came across an old photo.",
+      "note": "",
+      "id": "v_020"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "come back for",
+      "back": "повернутися за чимось",
+      "example": "He came back for his keys.",
+      "note": "прийменник змінює значення",
+      "id": "v_021"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "look forward to",
+      "back": "чекати з нетерпінням",
+      "example": "I look forward to hearing from you.",
+      "note": "після to — герундій",
+      "id": "v_022"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "look into",
+      "back": "розслідувати",
+      "example": "The police looked into the case.",
+      "note": "",
+      "id": "v_023"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "put up with",
+      "back": "миритися з",
+      "example": "She won't put up with the noise.",
+      "note": "",
+      "id": "v_024"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "put off",
+      "back": "відкладати",
+      "example": "Don't put off the exam.",
+      "note": "",
+      "id": "v_025"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "get over",
+      "back": "подолати, оговтатися",
+      "example": "It took him a month to get over the flu.",
+      "note": "",
+      "id": "v_026"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "get rid of",
+      "back": "позбутися",
+      "example": "We got rid of the old furniture.",
+      "note": "",
+      "id": "v_027"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "turn out",
+      "back": "виявитися",
+      "example": "It turned out to be a mistake.",
+      "note": "",
+      "id": "v_028"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "turn down",
+      "back": "відхилити пропозицію",
+      "example": "They turned down the offer.",
+      "note": "",
+      "id": "v_029"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "show up / turn up",
+      "back": "з'явитися",
+      "example": "He finally showed up at nine.",
+      "note": "appeared не бере up",
+      "id": "v_030"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "carry out",
+      "back": "виконувати, проводити",
+      "example": "They carried out the experiment.",
+      "note": "carry без out = нести",
+      "id": "v_031"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "point out",
+      "back": "зазначити, вказати",
+      "example": "She pointed out the error.",
+      "note": "",
+      "id": "v_032"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "cut down on",
+      "back": "скоротити",
+      "example": "Try to cut down on sugar.",
+      "note": "",
+      "id": "v_033"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "crack down on",
+      "back": "посилити боротьбу з",
+      "example": "Police cracked down on speeding.",
+      "note": "",
+      "id": "v_034"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "keep up with",
+      "back": "встигати за",
+      "example": "It's hard to keep up with the news.",
+      "note": "",
+      "id": "v_035"
+    },
+    {
+      "deck": "eng_phrasal",
+      "front": "account for",
+      "back": "пояснювати; складати частку",
+      "example": "This accounts for 20% of sales.",
+      "note": "",
+      "id": "v_036"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "depend ON",
+      "back": "залежати від",
+      "example": "It depends on the weather.",
+      "note": "",
+      "id": "v_037"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "interfere WITH",
+      "back": "заважати чомусь",
+      "example": "Noise interferes with concentration.",
+      "note": "disturb — без прийменника",
+      "id": "v_038"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "succeed IN",
+      "back": "досягти успіху в",
+      "example": "She succeeded in solving it.",
+      "note": "",
+      "id": "v_039"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "capable OF",
+      "back": "здатний на",
+      "example": "He is capable of great things.",
+      "note": "",
+      "id": "v_040"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "responsible FOR",
+      "back": "відповідальний за",
+      "example": "Who is responsible for this?",
+      "note": "",
+      "id": "v_041"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "similar TO",
+      "back": "схожий на",
+      "example": "This is similar to the first case.",
+      "note": "",
+      "id": "v_042"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "different FROM",
+      "back": "відмінний від",
+      "example": "Her view is different from mine.",
+      "note": "",
+      "id": "v_043"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "aware OF",
+      "back": "обізнаний про",
+      "example": "Are you aware of the risks?",
+      "note": "",
+      "id": "v_044"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "prevent FROM",
+      "back": "запобігати, не давати",
+      "example": "Rain prevented us from leaving.",
+      "note": "",
+      "id": "v_045"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "consist OF",
+      "back": "складатися з",
+      "example": "The test consists of two parts.",
+      "note": "",
+      "id": "v_046"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "result IN / FROM",
+      "back": "призводити до / походити від",
+      "example": "Errors result in delays.",
+      "note": "",
+      "id": "v_047"
+    },
+    {
+      "deck": "eng_prep",
+      "front": "insist ON",
+      "back": "наполягати на",
+      "example": "He insisted on paying.",
+      "note": "",
+      "id": "v_048"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "affect / effect",
+      "back": "впливати (дієслово) / наслідок (іменник)",
+      "example": "Stress affects health. The effect was clear.",
+      "note": "",
+      "id": "v_049"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "raise / rise",
+      "back": "піднімати щось / підніматися самому",
+      "example": "Prices rise. They raised prices.",
+      "note": "",
+      "id": "v_050"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "say / tell",
+      "back": "say something / tell somebody something",
+      "example": "He told me the truth.",
+      "note": "",
+      "id": "v_051"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "borrow / lend",
+      "back": "взяти в борг / позичити комусь",
+      "example": "Can I borrow it? He lent me a book.",
+      "note": "",
+      "id": "v_052"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "economic / economical",
+      "back": "стосовно економіки / ощадливий",
+      "example": "economic growth; an economical car",
+      "note": "",
+      "id": "v_053"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "historic / historical",
+      "back": "визначний / стосовно історії",
+      "example": "a historic decision; historical research",
+      "note": "",
+      "id": "v_054"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "sensible / sensitive",
+      "back": "розсудливий / чутливий",
+      "example": "a sensible choice; sensitive skin",
+      "note": "",
+      "id": "v_055"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "hardly / hard",
+      "back": "ледве / наполегливо",
+      "example": "He hardly works. He works hard.",
+      "note": "різні значення!",
+      "id": "v_056"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "few / a few",
+      "back": "мало / кілька",
+      "example": "few people came (мало); a few came (кілька)",
+      "note": "",
+      "id": "v_057"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "farther / further",
+      "back": "лише відстань / також «додатковий»",
+      "example": "further information",
+      "note": "не farther information",
+      "id": "v_058"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "search / check",
+      "back": "шукати відсутнє / перевіряти наявне",
+      "example": "search for keys; check the results",
+      "note": "",
+      "id": "v_059"
+    },
+    {
+      "deck": "eng_pairs",
+      "front": "nothing / anything",
+      "back": "без not / з not",
+      "example": "We learned nothing. We didn't learn anything.",
+      "note": "шукай граматичне not",
+      "id": "v_060"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "ефектний / ефективний",
+      "back": "вражаючий / результативний",
+      "example": "ефектний вихід; ефективний метод",
+      "note": "",
+      "id": "v_061"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "особистий / особовий",
+      "back": "власний / стосовно особи в обліку",
+      "example": "особисті речі; особова справа",
+      "note": "",
+      "id": "v_062"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "громадський / громадянський",
+      "back": "суспільний / стосовно громадянина",
+      "example": "громадський транспорт; громадянський обов'язок",
+      "note": "",
+      "id": "v_063"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "виборний / виборчий",
+      "back": "якого обирають / стосовно виборів",
+      "example": "виборна посада; виборча дільниця",
+      "note": "",
+      "id": "v_064"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "дільниця / ділянка",
+      "back": "адміністративна одиниця / частина простору",
+      "example": "виборча дільниця; земельна ділянка",
+      "note": "",
+      "id": "v_065"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "уява / уявлення",
+      "back": "здатність фантазувати / знання про щось",
+      "example": "багата уява; уявлення про предмет",
+      "note": "",
+      "id": "v_066"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "пам'ятка / пам'ятник",
+      "back": "об'єкт спадщини / монумент",
+      "example": "пам'ятка архітектури; пам'ятник Шевченку",
+      "note": "",
+      "id": "v_067"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "чисельний / численний",
+      "back": "числовий / великий за кількістю",
+      "example": "чисельна перевага; численні звернення",
+      "note": "",
+      "id": "v_068"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "військовий / воєнний",
+      "back": "стосовно війська / стосовно війни",
+      "example": "військова частина; воєнний стан",
+      "note": "",
+      "id": "v_069"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "завдання / задача",
+      "back": "доручення / математична",
+      "example": "навчальне завдання; розв'язати задачу",
+      "note": "",
+      "id": "v_070"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "рідкий / рідкісний",
+      "back": "нещільний / який рідко трапляється",
+      "example": "рідке тісто; рідкісний вид",
+      "note": "",
+      "id": "v_071"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "освічений / досвідчений",
+      "back": "з освітою / з досвідом",
+      "example": "освічена людина; досвідчений фахівець",
+      "note": "",
+      "id": "v_072"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "компанія / кампанія",
+      "back": "товариство, фірма / система заходів",
+      "example": "дружня компанія; виборча кампанія",
+      "note": "",
+      "id": "v_073"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "дружний / дружній",
+      "back": "згуртований / приязний",
+      "example": "дружний колектив; дружня усмішка",
+      "note": "",
+      "id": "v_074"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "корисливий / корисний",
+      "back": "з вигодою для себе / що дає користь",
+      "example": "корисливий мотив; корисна порада",
+      "note": "",
+      "id": "v_075"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "виключно / винятково",
+      "back": "лише / надзвичайно",
+      "example": "виключно для членів; винятково важливо",
+      "note": "",
+      "id": "v_076"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "розв'язування / розв'язок",
+      "back": "процес / результат",
+      "example": "розв'язування задач; правильний розв'язок",
+      "note": "-ування = дія триває",
+      "id": "v_077"
+    },
+    {
+      "deck": "tznk_paronym",
+      "front": "положення / становище / стан",
+      "back": "теза, розташування / ситуація / фізичний",
+      "example": "основні положення; скрутне становище; стан здоров'я",
+      "note": "",
+      "id": "v_078"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "приймати участь",
+      "back": "брати участь",
+      "example": "Він бере участь у проєкті.",
+      "note": "калька з російської",
+      "id": "v_079"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "заключати договір",
+      "back": "укладати договір",
+      "example": "Сторони уклали договір.",
+      "note": "",
+      "id": "v_080"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "приймати рішення",
+      "back": "ухвалювати рішення",
+      "example": "Рада ухвалила рішення.",
+      "note": "",
+      "id": "v_081"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "приймати міри",
+      "back": "вживати заходів",
+      "example": "Було вжито заходів безпеки.",
+      "note": "",
+      "id": "v_082"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "на протязі року",
+      "back": "протягом / упродовж року",
+      "example": "Протягом року тривала робота.",
+      "note": "«на протязі» = на вітрі",
+      "id": "v_083"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "згідно наказу",
+      "back": "згідно з наказом",
+      "example": "Згідно з наказом ректора…",
+      "note": "згідно З, відповідно ДО",
+      "id": "v_084"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "не дивлячись на",
+      "back": "попри / незважаючи на",
+      "example": "Попри труднощі, роботу завершено.",
+      "note": "",
+      "id": "v_085"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "вірна відповідь",
+      "back": "правильна відповідь",
+      "example": "Оберіть правильну відповідь.",
+      "note": "",
+      "id": "v_086"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "задати питання",
+      "back": "поставити запитання",
+      "example": "Він поставив запитання.",
+      "note": "",
+      "id": "v_087"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "підняти питання",
+      "back": "порушити питання",
+      "example": "Автор порушує важливе питання.",
+      "note": "",
+      "id": "v_088"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "являтися (кимось)",
+      "back": "бути",
+      "example": "Він є керівником проєкту.",
+      "note": "",
+      "id": "v_089"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "у більшості випадків",
+      "back": "здебільшого",
+      "example": "Здебільшого це працює.",
+      "note": "",
+      "id": "v_090"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "за/з допомогою",
+      "back": "засіб → ЗА; особа → З",
+      "example": "за допомогою приладу; з допомогою колеги",
+      "note": "ключова пара!",
+      "id": "v_091"
+    },
+    {
+      "deck": "tznk_calque",
+      "front": "відноситися до",
+      "back": "належати до / ставитися до",
+      "example": "належить до групи; ставитися з повагою",
+      "note": "",
+      "id": "v_092"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "переливати з пустого в порожнє",
+      "back": "вести марні розмови",
+      "example": "",
+      "note": "",
+      "id": "v_093"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "товкти воду в ступі",
+      "back": "робити щось безрезультатно",
+      "example": "",
+      "note": "",
+      "id": "v_094"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "ведмежа послуга",
+      "back": "шкідлива допомога",
+      "example": "",
+      "note": "",
+      "id": "v_095"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "як кіт наплакав",
+      "back": "дуже мало",
+      "example": "",
+      "note": "",
+      "id": "v_096"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "хоч греблю гати",
+      "back": "дуже багато",
+      "example": "",
+      "note": "",
+      "id": "v_097"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "зарубати на носі",
+      "back": "добре запам'ятати",
+      "example": "",
+      "note": "",
+      "id": "v_098"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "собаку з'їсти",
+      "back": "мати великий досвід",
+      "example": "",
+      "note": "",
+      "id": "v_099"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "водити за носа",
+      "back": "обманювати",
+      "example": "",
+      "note": "",
+      "id": "v_100"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "вилами по воді писано",
+      "back": "непевно, невідомо",
+      "example": "",
+      "note": "",
+      "id": "v_101"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "ахіллесова п'ята",
+      "back": "вразливе місце",
+      "example": "",
+      "note": "антична",
+      "id": "v_102"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "дамоклів меч",
+      "back": "постійна загроза",
+      "example": "",
+      "note": "антична",
+      "id": "v_103"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "авгієві стайні",
+      "back": "крайня занедбаність",
+      "example": "",
+      "note": "антична",
+      "id": "v_104"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "піррова перемога",
+      "back": "перемога ціною надмірних втрат",
+      "example": "",
+      "note": "антична",
+      "id": "v_105"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "прокрустове ложе",
+      "back": "штучна мірка",
+      "example": "",
+      "note": "антична",
+      "id": "v_106"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "сізіфова праця",
+      "back": "марна робота",
+      "example": "",
+      "note": "антична",
+      "id": "v_107"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "яблуко розбрату",
+      "back": "причина сварки",
+      "example": "",
+      "note": "антична",
+      "id": "v_108"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "передати куті меду",
+      "back": "перестаратися",
+      "example": "",
+      "note": "",
+      "id": "v_109"
+    },
+    {
+      "deck": "tznk_phraseo",
+      "front": "з дощу та під ринву",
+      "back": "з поганого в гірше",
+      "example": "",
+      "note": "",
+      "id": "v_110"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "пізнання / знання",
+      "back": "процес / результат",
+      "example": "",
+      "note": "стрілка лише в один бік",
+      "id": "v_111"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "фабрикація / фальсифікація",
+      "back": "вигадав з нуля / змінив наявне",
+      "example": "",
+      "note": "фАбрикація = Абсолютно вигадав",
+      "id": "v_112"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "об'єкт / предмет",
+      "back": "ширше поле / аспект у ньому",
+      "example": "",
+      "note": "об'єкт = поле, предмет = ділянка",
+      "id": "v_113"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "мета / завдання",
+      "back": "один результат / кроки до нього",
+      "example": "",
+      "note": "",
+      "id": "v_114"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "факт дійсності / факт науки",
+      "back": "подія / зафіксоване знання про неї",
+      "example": "",
+      "note": "",
+      "id": "v_115"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "спостереження / експеримент",
+      "back": "без втручання / з втручанням і контролем",
+      "example": "",
+      "note": "",
+      "id": "v_116"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "індукція / дедукція",
+      "back": "від часткового до загального / навпаки",
+      "example": "",
+      "note": "індукція — ймовірна",
+      "id": "v_117"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "аналіз / синтез",
+      "back": "поділ на частини / об'єднання в ціле",
+      "example": "",
+      "note": "",
+      "id": "v_118"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "метод / методика / методологія",
+      "back": "спосіб / алгоритм / вчення про методи",
+      "example": "",
+      "note": "",
+      "id": "v_119"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "апробація / впровадження",
+      "back": "обговорення / практичне застосування",
+      "example": "",
+      "note": "",
+      "id": "v_120"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "верифікація / фальсифікованість",
+      "back": "підтвердження досвідом / спростовуваність",
+      "example": "",
+      "note": "друге — Поппер",
+      "id": "v_121"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "верифікація / валідизація",
+      "back": "на істинність / на придатність",
+      "example": "",
+      "note": "",
+      "id": "v_122"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "фундаментальні / прикладні",
+      "back": "нові закономірності / практичне застосування",
+      "example": "",
+      "note": "",
+      "id": "v_123"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "абсолютна / відносна істина",
+      "back": "вичерпне знання / неповне, що уточнюється",
+      "example": "",
+      "note": "",
+      "id": "v_124"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "гіпотеза / теорія",
+      "back": "припущення / підтверджена система",
+      "example": "",
+      "note": "",
+      "id": "v_125"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "первинні / вторинні джерела",
+      "back": "самі результати / їх обробка",
+      "example": "",
+      "note": "стаття / реферат",
+      "id": "v_126"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "парадигма / принцип",
+      "back": "зразок науки епохи / вихідне положення",
+      "example": "",
+      "note": "",
+      "id": "v_127"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "агностицизм / скептицизм",
+      "back": "пізнання неможливе / варто сумніватися",
+      "example": "",
+      "note": "",
+      "id": "v_128"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "рефлексія / компетентність",
+      "back": "осмислення методів / уміння застосовувати",
+      "example": "",
+      "note": "",
+      "id": "v_129"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "аспірантура / докторантура",
+      "back": "PhD, 4 роки / доктор наук, 2 роки",
+      "example": "",
+      "note": "",
+      "id": "v_130"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "ISSN / ISBN / DOI / ORCID",
+      "back": "журнал / книга / стаття / науковець",
+      "example": "",
+      "note": "",
+      "id": "v_131"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "вчена / наглядова рада",
+      "back": "наукова діяльність / нагляд за майном",
+      "example": "",
+      "note": "",
+      "id": "v_132"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "чотири теорії істини",
+      "back": "відповідність / узгодженість / угода / корисність",
+      "example": "",
+      "note": "кореспондентська, когерентна, конвенційна, прагматична",
+      "id": "v_133"
+    },
+    {
+      "deck": "yevv_terms",
+      "front": "чотири рівні методології",
+      "back": "філософський / загальнонауковий / конкретнонауковий / технологічний",
+      "example": "",
+      "note": "«сукупність галузей» = загальнонауковий",
+      "id": "v_134"
+    }
+  ]
+}

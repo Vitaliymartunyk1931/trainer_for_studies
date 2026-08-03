@@ -1,0 +1,99 @@
+{% extends "base.html" %}
+{% block title %}{% if q %}Редагування питання{% else %}Нове питання{% endif %}{% endblock %}
+{% block page_name %}{% if q %}Редагування{% else %}Нове питання{% endif %}{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+  <div class="page-head">
+    <h1 class="mb-0">{% if q %}Редагувати питання{% else %}Додати питання{% endif %}</h1>
+    <p>{% if q %}ID: <span class="mono">{{ q.id }}</span>{% else %}Заповніть поля — ID створиться автоматично.{% endif %}</p>
+  </div>
+
+  <form method="post" class="card" novalidate>
+    {% csrf_token %}
+
+    <div class="grid grid-2">
+      <div class="field">
+        <label for="exam">Іспит</label>
+        <select name="exam" id="exam" class="input" required>
+          {% for e in exams %}<option value="{{ e.code }}" {% if q.exam == e.code %}selected{% endif %}>{{ e.title }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="block">Блок</label>
+        <select name="block" id="block" class="input" required>
+          {% for b in blocks %}<option value="{{ b.code }}" {% if q.block == b.code %}selected{% endif %}>{{ b.title }}</option>{% endfor %}
+        </select>
+      </div>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="field">
+        <label for="topic">Тема</label>
+        <select name="topic" id="topic" class="input">
+          <option value="">Без теми</option>
+          {% for t in topics %}<option value="{{ t.code }}" {% if q.topic == t.code %}selected{% endif %}>{{ t.title }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="difficulty">Складність</label>
+        <select name="difficulty" id="difficulty" class="input">
+          <option value="1" {% if q.difficulty == 1 %}selected{% endif %}>1 — базова</option>
+          <option value="2" {% if q.difficulty == 2 or not q %}selected{% endif %}>2 — середня</option>
+          <option value="3" {% if q.difficulty == 3 %}selected{% endif %}>3 — висока</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="text">Текст питання</label>
+      <textarea name="text" id="text" class="input" required>{{ q.text|default:"" }}</textarea>
+    </div>
+
+    <h3 class="mt-3">Варіанти відповіді</h3>
+    {% for key in "ABCD" %}
+    <div class="field">
+      <label for="option_{{ key }}">Варіант {{ key }}</label>
+      <input type="text" name="option_{{ key }}" id="option_{{ key }}" class="input"
+             value="{% for o in q.options %}{% if o.key == key %}{{ o.text }}{% endif %}{% endfor %}">
+    </div>
+    {% endfor %}
+
+    <div class="field">
+      <label for="correct">Правильна відповідь</label>
+      <select name="correct" id="correct" class="input" required>
+        {% for key in "ABCD" %}<option value="{{ key }}" {% if q.correct == key %}selected{% endif %}>{{ key }}</option>{% endfor %}
+      </select>
+    </div>
+
+    <h3 class="mt-3">Розбір</h3>
+    <div class="field">
+      <label for="explanation">Пояснення</label>
+      <textarea name="explanation" id="explanation" class="input">{{ q.explanation|default:"" }}</textarea>
+      <span class="hint">Чому правильна саме ця відповідь і чим хибні інші.</span>
+    </div>
+
+    <div class="grid grid-2">
+      <div class="field">
+        <label for="trap_type">Тип пастки</label>
+        <select name="trap_type" id="trap_type" class="input">
+          <option value="">Немає</option>
+          {% for t in trap_types %}<option value="{{ t.code }}" {% if q.trap_type == t.code %}selected{% endif %}>{{ t.title }}</option>{% endfor %}
+        </select>
+      </div>
+      <div class="field">
+        <label for="anchor">Якір</label>
+        <select name="anchor" id="anchor" class="input">
+          <option value="">Немає</option>
+          {% for a in anchors %}<option value="{{ a.code }}" {% if q.anchor == a.code %}selected{% endif %}>{{ a.title }}</option>{% endfor %}
+        </select>
+      </div>
+    </div>
+
+    <div class="row-between mt-3">
+      <a href="{% url 'quiz:admin_questions' %}" class="btn btn-ghost">Скасувати</a>
+      <button type="submit" class="btn btn-primary">Зберегти питання</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}Історія спроб{% endblock %}
+{% block page_name %}Історія спроб{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Історія спроб</h1>
+  <p>Усі ваші тести й динаміка результатів.</p>
+</div>
+
+{% if attempts %}
+<div class="card">
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Дата</th><th>Напрям</th><th>Питань</th><th>Правильно</th><th>Результат</th><th></th></tr>
+      </thead>
+      <tbody>
+      {% for a in attempts %}
+        <tr>
+          <td class="mono small">{{ a.started|slice:":16" }}</td>
+          <td>{{ a.exam_title }}</td>
+          <td class="mono">{{ a.total }}</td>
+          <td class="mono">{{ a.right }}</td>
+          <td>
+            {% if a.finished %}
+              <span class="badge {% if a.score >= 80 %}badge-ok{% elif a.score < 50 %}badge-err{% else %}badge-amber{% endif %}">{{ a.score }}%</span>
+            {% else %}<span class="badge">не завершено</span>{% endif %}
+          </td>
+          <td style="text-align:right">
+            {% if a.finished %}
+              <a href="{% url 'quiz:result' a.id %}" class="btn btn-ghost btn-sm">Розбір</a>
+            {% else %}
+              <a href="{% url 'quiz:run' a.id 1 %}" class="btn btn-primary btn-sm">Продовжити</a>
+            {% endif %}
+          </td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% else %}
+<div class="card">
+  <div class="empty">
+    <div class="empty-title">Спроб ще немає</div>
+    <p class="mb-2">Пройдіть перший тест — і тут з'явиться ваша динаміка.</p>
+    <a href="{% url 'quiz:start' %}" class="btn btn-primary">Почати</a>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

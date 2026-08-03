@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+
+{% block title %}Тренування слів{% endblock %}
+{% block page_name %}Тренування{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+
+  <div class="row-between mb-2 wrap">
+    <div class="row wrap">
+      <span class="badge badge-accent">Нові: {{ stats.new }}</span>
+      <span class="badge badge-amber">Вивчаються: {{ stats.learning }}</span>
+      <span class="badge badge-ok">Засвоєно: {{ stats.known }}</span>
+    </div>
+    <a href="{% url 'vocab:index' %}" class="btn btn-ghost btn-sm">Усі слова</a>
+  </div>
+
+  {% if card %}
+  <div class="row-between mb-2">
+    <span class="small dim">Залишилося сьогодні: <strong>{{ left }}</strong></span>
+    {% if deck_title %}<span class="badge">{{ deck_title }}</span>{% endif %}
+  </div>
+
+  <div class="flashcard" data-flashcard>
+    <div class="flashcard-front">
+      <div class="flashcard-label">Сторона питання</div>
+      <div class="flashcard-term">{{ card.front }}</div>
+      <button type="button" class="btn btn-primary btn-lg mt-3" data-reveal>
+        Показати відповідь
+      </button>
+      <p class="tiny mute mt-2 mb-0">Спершу спробуйте згадати самі — саме це закріплює пам'ять.</p>
+    </div>
+
+    <div class="flashcard-back" hidden data-back>
+      <div class="flashcard-label">Відповідь</div>
+      <div class="flashcard-term">{{ card.back }}</div>
+
+      {% if card.example %}
+      <div class="explain mt-2">
+        <div class="explain-label">Приклад</div>
+        {{ card.example }}
+      </div>
+      {% endif %}
+
+      {% if card.note %}
+      <div class="anchor">
+        <div class="anchor-label">Зверніть увагу</div>
+        <div class="anchor-text">{{ card.note }}</div>
+      </div>
+      {% endif %}
+
+      <form method="post" class="mt-3">
+        {% csrf_token %}
+        <input type="hidden" name="card" value="{{ card.id }}">
+        <div class="grade-row">
+          {% for code, label, value in grades %}
+          <button type="submit" name="grade" value="{{ code }}"
+                  class="btn {% if code == 'again' %}btn-danger{% elif code == 'good' or code == 'easy' %}btn-primary{% else %}btn-ghost{% endif %}">
+            {{ label }}
+          </button>
+          {% endfor %}
+        </div>
+        <p class="tiny mute mt-2 mb-0" style="text-align:center">
+          «Не згадав» поверне картку сьогодні ж. «Знаю впевнено» відкладе її надовго.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  {% else %}
+  <div class="card">
+    <div class="empty">
+      <div class="empty-title">На сьогодні все</div>
+      <p class="mb-2">
+        {% if stats.total %}
+          Усі картки повторені. Наступні з'являться, щойно настане їхній час.
+        {% else %}
+          У цій колоді ще немає слів.
+        {% endif %}
+      </p>
+      <div class="row" style="justify-content:center">
+        <a href="{% url 'vocab:index' %}" class="btn btn-primary">Переглянути словник</a>
+        {% if user.is_staff %}
+        <a href="{% url 'vocab:create' %}" class="btn btn-ghost">Додати слово</a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if decks %}
+  <div class="card mt-2">
+    <h3 class="mb-2">Тренувати окрему колоду</h3>
+    <div class="row wrap">
+      <a href="{% url 'vocab:train' %}" class="btn btn-sm {% if not deck_code %}btn-primary{% else %}btn-ghost{% endif %}">Усі</a>
+      {% for d in decks %}
+      <a href="{% url 'vocab:train' %}?deck={{ d.code }}"
+         class="btn btn-sm {% if deck_code == d.code %}btn-primary{% else %}btn-ghost{% endif %}">{{ d.title }}</a>
+      {% endfor %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+
+<script>
+  document.querySelectorAll("[data-reveal]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var wrap = btn.closest("[data-flashcard]");
+      wrap.querySelector(".flashcard-front").hidden = true;
+      wrap.querySelector("[data-back]").hidden = false;
+    });
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === " " || e.key === "Enter") {
+      var btn = document.querySelector("[data-reveal]");
+      if (btn && !btn.closest(".flashcard-front").hidden) {
+        e.preventDefault();
+        btn.click();
+      }
+    }
+  });
+</script>
+{% endblock %}

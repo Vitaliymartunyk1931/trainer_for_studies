@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block title %}Питання {{ index }} з {{ total }}{% endblock %}
+{% block page_name %}Тест{% endblock %}
+
+{% block topbar_extra %}
+<span class="mono small dim" data-timer="{{ attempt.started_ts|default:0 }}">00:00</span>
+{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+
+  <div class="row-between mb-1">
+    <span class="small strong">Питання {{ index }} з {{ total }}</span>
+    {% if block_title %}<span class="badge badge-accent">{{ block_title }}</span>{% endif %}
+  </div>
+  <div class="progress mb-3">
+    <div class="progress-bar" style="width: {{ progress }}%"></div>
+  </div>
+
+  <div class="card">
+    <p style="font-size:1.06rem; line-height:1.65">{{ question.text|linebreaksbr }}</p>
+
+    <form method="post" novalidate>
+      {% csrf_token %}
+
+      <div class="choices">
+        {% for o in question.options %}
+        <label class="choice">
+          <input type="radio" name="choice" value="{{ o.key }}"
+                 {% if given and given.chosen == o.key %}checked{% endif %} required>
+          <span class="choice-key">{{ o.key }}</span>
+          <span class="choice-text">{{ o.text }}</span>
+        </label>
+        {% endfor %}
+      </div>
+
+      <div data-cause-block data-correct="{{ question.correct }}" hidden>
+        <div class="anchor">
+          <div class="anchor-label">Якщо помилитеся — позначте причину</div>
+          <p class="small mb-2">Це найважливіша частина: саме розподіл причин показує,
+          що саме тренувати далі.</p>
+          <div class="field mb-0">
+            <select name="cause" class="input">
+              {% for value, label in causes %}
+              <option value="{{ value }}" {% if given and given.cause == value %}selected{% endif %}>{{ label }}</option>
+              {% endfor %}
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="row-between mt-3">
+        <a href="{% url 'pages:dashboard' %}" class="btn btn-ghost">Зупинити</a>
+        <button type="submit" class="btn btn-primary">
+          {% if index == total %}Завершити тест{% else %}Далі{% endif %}
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <p class="tiny mute mt-2" style="text-align:center">
+    Відповідь можна змінити, доки ви не перейшли далі. Не поспішайте: час є.
+  </p>
+</div>
+{% endblock %}

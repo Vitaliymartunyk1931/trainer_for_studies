@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Новий тест{% endblock %}
+{% block page_name %}Новий тест{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+  <div class="page-head">
+    <h1 class="mb-0">Налаштувати тест</h1>
+    <p>Оберіть напрям і обсяг. Питання добираються випадково з бази.</p>
+  </div>
+
+  <div class="card">
+    <form method="post" novalidate>
+      {% csrf_token %}
+      <div class="field">
+        <label for="exam">Іспит</label>
+        <select name="exam" id="exam" class="input">
+          <option value="">Усі напрями</option>
+          {% for e in exams %}<option value="{{ e.code }}">{{ e.title }}</option>{% endfor %}
+        </select>
+        <span class="hint">Залиште «Усі», щоб змішати питання з різних іспитів.</span>
+      </div>
+
+      <div class="field">
+        <label for="block">Блок завдань</label>
+        <select name="block" id="block" class="input">
+          <option value="">Усі блоки</option>
+          {% for b in blocks %}<option value="{{ b.code }}">{{ b.title }}</option>{% endfor %}
+        </select>
+        <span class="hint">Оберіть конкретний блок, щоб тренувати слабке місце.</span>
+      </div>
+
+      <div class="field">
+        <label for="limit">Кількість питань</label>
+        <input type="number" name="limit" id="limit" class="input" value="10" min="1" max="100">
+        <span class="hint">Для щоденної практики достатньо 10–15.</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block btn-lg">Почати тест</button>
+    </form>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block title %}{% if c %}Редагування слова{% else %}Нове слово{% endif %}{% endblock %}
+{% block page_name %}Словник{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+  <div class="page-head">
+    <h1 class="mb-0">{% if c %}Редагувати слово{% else %}Додати слово{% endif %}</h1>
+    <p>Картка має дві сторони: питання і відповідь.</p>
+  </div>
+
+  <form method="post" class="card" novalidate>
+    {% csrf_token %}
+
+    <div class="field">
+      <label for="deck">Колода</label>
+      <select name="deck" id="deck" class="input" required>
+        {% for d in decks %}<option value="{{ d.code }}" {% if c.deck == d.code %}selected{% endif %}>{{ d.title }}</option>{% endfor %}
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="front">Сторона питання</label>
+      <input type="text" name="front" id="front" class="input" value="{{ c.front|default:'' }}" required>
+      <span class="hint">Те, що показується першим: слово, вираз або пара для розрізнення.</span>
+    </div>
+
+    <div class="field">
+      <label for="back">Сторона відповіді</label>
+      <input type="text" name="back" id="back" class="input" value="{{ c.back|default:'' }}" required>
+      <span class="hint">Переклад або пояснення.</span>
+    </div>
+
+    <div class="field">
+      <label for="example">Приклад уживання</label>
+      <textarea name="example" id="example" class="input">{{ c.example|default:'' }}</textarea>
+      <span class="hint">Речення запам'ятовується краще за окреме слово.</span>
+    </div>
+
+    <div class="field">
+      <label for="note">Примітка</label>
+      <input type="text" name="note" id="note" class="input" value="{{ c.note|default:'' }}">
+      <span class="hint">Типова помилка або те, з чим плутають.</span>
+    </div>
+
+    <div class="row-between mt-3">
+      <a href="{% url 'vocab:index' %}" class="btn btn-ghost">Скасувати</a>
+      <button type="submit" class="btn btn-primary">Зберегти картку</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

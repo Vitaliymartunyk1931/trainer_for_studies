@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block title %}Бібліотека матеріалів{% endblock %}
+{% block page_name %}Бібліотека{% endblock %}
+
+{% block content %}
+<div class="page-head">
+  <h1 class="mb-0">Бібліотека</h1>
+  <p>Теорія й техніки виконання. Знайдено: {{ materials|length }}.</p>
+</div>
+
+<form method="get" class="filters">
+  <div class="field field-wide">
+    <label for="q">Пошук</label>
+    <input type="search" name="q" id="q" class="input" value="{{ filters.q }}" placeholder="Назва або зміст матеріалу">
+  </div>
+  <div class="field">
+    <label for="exam">Іспит</label>
+    <select name="exam" id="exam" class="input">
+      <option value="">Усі</option>
+      {% for e in exams %}<option value="{{ e.code }}" {% if filters.exam == e.code %}selected{% endif %}>{{ e.title }}</option>{% endfor %}
+    </select>
+  </div>
+  <button type="submit" class="btn btn-primary">Знайти</button>
+  <a href="{% url 'library:index' %}" class="btn btn-ghost">Скинути</a>
+</form>
+
+{% if materials %}
+<div class="grid grid-2">
+  {% for m in materials %}
+  <a href="{% url 'library:read' m.slug %}" class="card" style="color:inherit">
+    <span class="badge badge-accent mb-1">{{ m.exam_title }}</span>
+    <h3 class="mb-1">{{ m.title }}</h3>
+    <p class="dim small mb-2">{{ m.summary }}</p>
+    <span class="tiny mute">Читати {% if m.minutes %}· {{ m.minutes }} хв{% endif %}</span>
+  </a>
+  {% endfor %}
+</div>
+{% else %}
+<div class="card"><div class="empty">
+  <div class="empty-title">Матеріалів не знайдено</div>
+  <p class="mb-0">Змініть запит або скиньте фільтри.</p>
+</div></div>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+db.sqlite3
+staticfiles/
+data/*.tmp
+.env
+.DS_Store
+.idea/
+.vscode/
+data/attempts.json
+data/progress.json

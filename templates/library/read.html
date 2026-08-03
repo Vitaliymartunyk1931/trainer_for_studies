@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}{{ m.title }}{% endblock %}
+{% block page_name %}Бібліотека{% endblock %}
+
+{% block content %}
+<div class="container-narrow">
+  <a href="{% url 'library:index' %}" class="small dim">← Усі матеріали</a>
+
+  <div class="page-head mt-2">
+    <span class="badge badge-accent mb-1">{{ m.exam_title }}</span>
+    <h1 class="mb-0">{{ m.title }}</h1>
+    <p>{{ m.summary }}</p>
+  </div>
+
+  <article class="card" style="font-size:1rem; line-height:1.75">
+    {{ m.body|linebreaks }}
+  </article>
+
+  {% if others %}
+  <h2 class="mt-3">Далі за цим напрямом</h2>
+  <div class="grid grid-2">
+    {% for o in others %}
+    <a href="{% url 'library:read' o.slug %}" class="card" style="color:inherit">
+      <h3 class="mb-1" style="font-size:1rem">{{ o.title }}</h3>
+      <p class="dim small mb-0">{{ o.summary|truncatechars:90 }}</p>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="row mt-3">
+    <a href="{% url 'quiz:start' %}" class="btn btn-primary">Перевірити себе тестом</a>
+  </div>
+</div>
+{% endblock %}
